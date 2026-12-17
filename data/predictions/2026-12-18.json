@@ -1,0 +1,3436 @@
+{
+ "schema": 1,
+ "draw_date": "2026-12-18",
+ "draw_weekday": "Friday",
+ "generated_at": "2026-12-17T21:47:43+00:00",
+ "generated_at_uk": "2026-12-17T21:47:43+00:00",
+ "trigger": "manual",
+ "strategy_version": "1.0.0",
+ "seed_salt": "feff0a91",
+ "star_max": 12,
+ "data_snapshot": {
+  "draws_used": 2007,
+  "last_draw_used": "2026-12-15"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "strategy": "frequency",
+   "strategy_name": "Frequency-weighted",
+   "main": [
+    15,
+    17,
+    25,
+    44,
+    50
+   ],
+   "stars": [
+    2,
+    9
+   ],
+   "rationale": "Numbers sampled with weight exp(z), where z is how far each number's all-time frequency sits above or below its expected value. Frequently drawn numbers are favoured but not guaranteed (the weighting is randomised).",
+   "stats": {
+    "sum": 151,
+    "sum_percentile": 77,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 35,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 15,
+      "count": 206,
+      "rank": 19,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 25,
+      "count": 211,
+      "rank": 12,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 44,
+      "count": 230,
+      "rank": 1,
+      "draws_since_seen": 7
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 9,
+      "count": 367,
+      "rank_era_adjusted": 6,
+      "draws_since_seen": 4
+     }
+    ],
+    "popularity": 10,
+    "popularity_reasons": [
+     "several multiples of 5 or 7"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 197,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L02",
+   "strategy": "frequency",
+   "strategy_name": "Frequency-weighted",
+   "main": [
+    17,
+    23,
+    26,
+    35,
+    44
+   ],
+   "stars": [
+    2,
+    3
+   ],
+   "rationale": "Numbers sampled with weight exp(z), where z is how far each number's all-time frequency sits above or below its expected value. Frequently drawn numbers are favoured but not guaranteed (the weighting is randomised).",
+   "stats": {
+    "sum": 145,
+    "sum_percentile": 71,
+    "odd": 3,
+    "even": 2,
+    "low": 2,
+    "high": 3,
+    "span": 27,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 35,
+      "count": 212,
+      "rank": 11,
+      "draws_since_seen": 9
+     },
+     {
+      "n": 44,
+      "count": 230,
+      "rank": 1,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 201,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L03",
+   "strategy": "frequency",
+   "strategy_name": "Frequency-weighted",
+   "main": [
+    10,
+    21,
+    26,
+    29,
+    44
+   ],
+   "stars": [
+    8,
+    12
+   ],
+   "rationale": "Numbers sampled with weight exp(z), where z is how far each number's all-time frequency sits above or below its expected value. Frequently drawn numbers are favoured but not guaranteed (the weighting is randomised).",
+   "stats": {
+    "sum": 130,
+    "sum_percentile": 51,
+    "odd": 2,
+    "even": 3,
+    "low": 2,
+    "high": 3,
+    "span": 34,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 21,
+      "count": 216,
+      "rank": 9,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 29,
+      "count": 219,
+      "rank": 7,
+      "draws_since_seen": 36
+     },
+     {
+      "n": 44,
+      "count": 230,
+      "rank": 1,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 158,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L04",
+   "strategy": "overdue",
+   "strategy_name": "Overdue / cold numbers",
+   "main": [
+    9,
+    28,
+    30,
+    40,
+    49
+   ],
+   "stars": [
+    7,
+    12
+   ],
+   "rationale": "Numbers weighted by how many draws since they last appeared ('overdue'). Included to test the gambler's-fallacy belief that absent numbers are 'due'.",
+   "stats": {
+    "sum": 156,
+    "sum_percentile": 82,
+    "odd": 2,
+    "even": 3,
+    "low": 1,
+    "high": 4,
+    "span": 40,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 9,
+      "count": 187,
+      "rank": 42,
+      "draws_since_seen": 17
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 30,
+      "count": 200,
+      "rank": 28,
+      "draws_since_seen": 15
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     },
+     {
+      "n": 49,
+      "count": 203,
+      "rank": 24,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 7,
+      "count": 352,
+      "rank_era_adjusted": 10,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 2,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 139,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L05",
+   "strategy": "overdue",
+   "strategy_name": "Overdue / cold numbers",
+   "main": [
+    7,
+    13,
+    28,
+    29,
+    33
+   ],
+   "stars": [
+    11,
+    12
+   ],
+   "rationale": "Numbers weighted by how many draws since they last appeared ('overdue'). Included to test the gambler's-fallacy belief that absent numbers are 'due'.",
+   "stats": {
+    "sum": 110,
+    "sum_percentile": 27,
+    "odd": 4,
+    "even": 1,
+    "low": 2,
+    "high": 3,
+    "span": 26,
+    "consecutive_pairs": 1,
+    "primes": 3,
+    "numbers": [
+     {
+      "n": 7,
+      "count": 207,
+      "rank": 16,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 13,
+      "count": 206,
+      "rank": 18,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 29,
+      "count": 219,
+      "rank": 7,
+      "draws_since_seen": 36
+     },
+     {
+      "n": 33,
+      "count": 175,
+      "rank": 49,
+      "draws_since_seen": 16
+     }
+    ],
+    "stars": [
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 17,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 150,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L06",
+   "strategy": "overdue",
+   "strategy_name": "Overdue / cold numbers",
+   "main": [
+    5,
+    17,
+    22,
+    27,
+    40
+   ],
+   "stars": [
+    4,
+    11
+   ],
+   "rationale": "Numbers weighted by how many draws since they last appeared ('overdue'). Included to test the gambler's-fallacy belief that absent numbers are 'due'.",
+   "stats": {
+    "sum": 111,
+    "sum_percentile": 28,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 35,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 5,
+      "count": 205,
+      "rank": 20,
+      "draws_since_seen": 7
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 22,
+      "count": 160,
+      "rank": 50,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 27,
+      "count": 207,
+      "rank": 17,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     }
+    ],
+    "stars": [
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 141,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L07",
+   "strategy": "odd_even",
+   "strategy_name": "Balanced odd/even",
+   "main": [
+    11,
+    27,
+    34,
+    40,
+    46
+   ],
+   "stars": [
+    1,
+    4
+   ],
+   "rationale": "Forced 2 odd / 3 even main numbers - the two most common splits (about 64% of draws combined) - and one odd + one even Lucky Star.",
+   "stats": {
+    "sum": 158,
+    "sum_percentile": 83,
+    "odd": 2,
+    "even": 3,
+    "low": 1,
+    "high": 4,
+    "span": 35,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 27,
+      "count": 207,
+      "rank": 17,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 34,
+      "count": 200,
+      "rank": 29,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     },
+     {
+      "n": 46,
+      "count": 178,
+      "rank": 48,
+      "draws_since_seen": 9
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 145,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L08",
+   "strategy": "odd_even",
+   "strategy_name": "Balanced odd/even",
+   "main": [
+    2,
+    17,
+    21,
+    37,
+    50
+   ],
+   "stars": [
+    5,
+    8
+   ],
+   "rationale": "Forced 3 odd / 2 even main numbers - the two most common splits (about 64% of draws combined) - and one odd + one even Lucky Star.",
+   "stats": {
+    "sum": 127,
+    "sum_percentile": 48,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 48,
+    "consecutive_pairs": 0,
+    "primes": 3,
+    "numbers": [
+     {
+      "n": 2,
+      "count": 187,
+      "rank": 41,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 21,
+      "count": 216,
+      "rank": 9,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 37,
+      "count": 219,
+      "rank": 8,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 5,
+      "count": 359,
+      "rank_era_adjusted": 8,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 155,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L09",
+   "strategy": "odd_even",
+   "strategy_name": "Balanced odd/even",
+   "main": [
+    4,
+    17,
+    18,
+    23,
+    25
+   ],
+   "stars": [
+    1,
+    2
+   ],
+   "rationale": "Forced 3 odd / 2 even main numbers - the two most common splits (about 64% of draws combined) - and one odd + one even Lucky Star.",
+   "stats": {
+    "sum": 87,
+    "sum_percentile": 9,
+    "odd": 3,
+    "even": 2,
+    "low": 5,
+    "high": 0,
+    "span": 21,
+    "consecutive_pairs": 1,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 18,
+      "count": 179,
+      "rank": 47,
+      "draws_since_seen": 11
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 25,
+      "count": 211,
+      "rank": 12,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 38,
+    "popularity_reasons": [
+     "all five numbers are 31 or lower (birthday range)",
+     "low total (numbers clustered at the bottom)"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 168,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L10",
+   "strategy": "low_high",
+   "strategy_name": "Balanced low/high",
+   "main": [
+    8,
+    10,
+    11,
+    42,
+    43
+   ],
+   "stars": [
+    4,
+    11
+   ],
+   "rationale": "Forced 3 low (1-25) / 2 high (26-50) numbers, the most common splits, and one low + one high Lucky Star.",
+   "stats": {
+    "sum": 114,
+    "sum_percentile": 32,
+    "odd": 2,
+    "even": 3,
+    "low": 3,
+    "high": 2,
+    "span": 35,
+    "consecutive_pairs": 2,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 8,
+      "count": 194,
+      "rank": 34,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 42,
+      "count": 225,
+      "rank": 3,
+      "draws_since_seen": 15
+     },
+     {
+      "n": 43,
+      "count": 182,
+      "rank": 45,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 10,
+    "popularity_reasons": [
+     "three or more numbers 1-12 (month range)"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 162,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L11",
+   "strategy": "low_high",
+   "strategy_name": "Balanced low/high",
+   "main": [
+    4,
+    23,
+    26,
+    36,
+    50
+   ],
+   "stars": [
+    2,
+    12
+   ],
+   "rationale": "Forced 2 low (1-25) / 3 high (26-50) numbers, the most common splits, and one low + one high Lucky Star.",
+   "stats": {
+    "sum": 139,
+    "sum_percentile": 63,
+    "odd": 1,
+    "even": 4,
+    "low": 2,
+    "high": 3,
+    "span": 46,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 36,
+      "count": 188,
+      "rank": 39,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 160,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L12",
+   "strategy": "low_high",
+   "strategy_name": "Balanced low/high",
+   "main": [
+    13,
+    14,
+    15,
+    41,
+    42
+   ],
+   "stars": [
+    4,
+    11
+   ],
+   "rationale": "Forced 3 low (1-25) / 2 high (26-50) numbers, the most common splits, and one low + one high Lucky Star.",
+   "stats": {
+    "sum": 125,
+    "sum_percentile": 45,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 29,
+    "consecutive_pairs": 3,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 13,
+      "count": 206,
+      "rank": 18,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 14,
+      "count": 208,
+      "rank": 14,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 15,
+      "count": 206,
+      "rank": 19,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 41,
+      "count": 184,
+      "rank": 43,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 42,
+      "count": 225,
+      "rank": 3,
+      "draws_since_seen": 15
+     }
+    ],
+    "stars": [
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 10,
+    "popularity_reasons": [
+     "run of 3 consecutive numbers"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 175,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L13",
+   "strategy": "profile",
+   "strategy_name": "Historical distribution profile",
+   "main": [
+    11,
+    24,
+    26,
+    36,
+    39
+   ],
+   "stars": [
+    6,
+    12
+   ],
+   "rationale": "Random line accepted only if it looks like a typical historical draw: sum 101-154 and spread 26-42 (central 60% of past draws), 2-3 odd, 2-3 low, no run of 3+, at most 2 numbers in any band of ten.",
+   "stats": {
+    "sum": 136,
+    "sum_percentile": 59,
+    "odd": 2,
+    "even": 3,
+    "low": 2,
+    "high": 3,
+    "span": 28,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 24,
+      "count": 205,
+      "rank": 21,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 36,
+      "count": 188,
+      "rank": 39,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     }
+    ],
+    "stars": [
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 147,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L14",
+   "strategy": "profile",
+   "strategy_name": "Historical distribution profile",
+   "main": [
+    15,
+    18,
+    26,
+    45,
+    49
+   ],
+   "stars": [
+    1,
+    6
+   ],
+   "rationale": "Random line accepted only if it looks like a typical historical draw: sum 101-154 and spread 26-42 (central 60% of past draws), 2-3 odd, 2-3 low, no run of 3+, at most 2 numbers in any band of ten.",
+   "stats": {
+    "sum": 153,
+    "sum_percentile": 79,
+    "odd": 3,
+    "even": 2,
+    "low": 2,
+    "high": 3,
+    "span": 34,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 15,
+      "count": 206,
+      "rank": 19,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 18,
+      "count": 179,
+      "rank": 47,
+      "draws_since_seen": 11
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 45,
+      "count": 211,
+      "rank": 13,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 49,
+      "count": 203,
+      "rank": 24,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 146,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L15",
+   "strategy": "profile",
+   "strategy_name": "Historical distribution profile",
+   "main": [
+    4,
+    9,
+    17,
+    38,
+    46
+   ],
+   "stars": [
+    2,
+    3
+   ],
+   "rationale": "Random line accepted only if it looks like a typical historical draw: sum 101-154 and spread 26-42 (central 60% of past draws), 2-3 odd, 2-3 low, no run of 3+, at most 2 numbers in any band of ten.",
+   "stats": {
+    "sum": 114,
+    "sum_percentile": 32,
+    "odd": 2,
+    "even": 3,
+    "low": 3,
+    "high": 2,
+    "span": 42,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 9,
+      "count": 187,
+      "rank": 42,
+      "draws_since_seen": 17
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 38,
+      "count": 205,
+      "rank": 22,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 46,
+      "count": 178,
+      "rank": 48,
+      "draws_since_seen": 9
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 164,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L16",
+   "strategy": "pairs",
+   "strategy_name": "Pair co-occurrence",
+   "main": [
+    4,
+    20,
+    23,
+    28,
+    40
+   ],
+   "stars": [
+    2,
+    12
+   ],
+   "rationale": "Seeded with 4, then each further number chosen in proportion to how often it has historically been drawn together with the numbers already picked (pair co-occurrence).",
+   "stats": {
+    "sum": 115,
+    "sum_percentile": 33,
+    "odd": 1,
+    "even": 4,
+    "low": 3,
+    "high": 2,
+    "span": 36,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 20,
+      "count": 204,
+      "rank": 23,
+      "draws_since_seen": 20
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 155,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L17",
+   "strategy": "pairs",
+   "strategy_name": "Pair co-occurrence",
+   "main": [
+    4,
+    5,
+    14,
+    23,
+    24
+   ],
+   "stars": [
+    3,
+    10
+   ],
+   "rationale": "Seeded with 5, then each further number chosen in proportion to how often it has historically been drawn together with the numbers already picked (pair co-occurrence).",
+   "stats": {
+    "sum": 70,
+    "sum_percentile": 2,
+    "odd": 2,
+    "even": 3,
+    "low": 5,
+    "high": 0,
+    "span": 20,
+    "consecutive_pairs": 2,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 5,
+      "count": 205,
+      "rank": 20,
+      "draws_since_seen": 7
+     },
+     {
+      "n": 14,
+      "count": 208,
+      "rank": 14,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 24,
+      "count": 205,
+      "rank": 21,
+      "draws_since_seen": 3
+     }
+    ],
+    "stars": [
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 10,
+      "count": 290,
+      "rank_era_adjusted": 4,
+      "draws_since_seen": 4
+     }
+    ],
+    "popularity": 46,
+    "popularity_reasons": [
+     "all five numbers are 31 or lower (birthday range)",
+     "three or more numbers share a last digit",
+     "low total (numbers clustered at the bottom)"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 177,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L18",
+   "strategy": "pairs",
+   "strategy_name": "Pair co-occurrence",
+   "main": [
+    6,
+    27,
+    31,
+    45,
+    47
+   ],
+   "stars": [
+    2,
+    12
+   ],
+   "rationale": "Seeded with 47, then each further number chosen in proportion to how often it has historically been drawn together with the numbers already picked (pair co-occurrence).",
+   "stats": {
+    "sum": 156,
+    "sum_percentile": 82,
+    "odd": 4,
+    "even": 1,
+    "low": 1,
+    "high": 4,
+    "span": 41,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 6,
+      "count": 193,
+      "rank": 35,
+      "draws_since_seen": 50
+     },
+     {
+      "n": 27,
+      "count": 207,
+      "rank": 17,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 31,
+      "count": 190,
+      "rank": 37,
+      "draws_since_seen": 11
+     },
+     {
+      "n": 45,
+      "count": 211,
+      "rank": 13,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 47,
+      "count": 190,
+      "rank": 38,
+      "draws_since_seen": 12
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 144,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L19",
+   "strategy": "recency",
+   "strategy_name": "Recency-weighted random",
+   "main": [
+    5,
+    6,
+    23,
+    34,
+    37
+   ],
+   "stars": [
+    1,
+    6
+   ],
+   "rationale": "Weighted random selection using exponentially-decayed frequencies (half-life 50 draws), so recent draws count more than old ones.",
+   "stats": {
+    "sum": 105,
+    "sum_percentile": 23,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 32,
+    "consecutive_pairs": 1,
+    "primes": 3,
+    "numbers": [
+     {
+      "n": 5,
+      "count": 205,
+      "rank": 20,
+      "draws_since_seen": 7
+     },
+     {
+      "n": 6,
+      "count": 193,
+      "rank": 35,
+      "draws_since_seen": 50
+     },
+     {
+      "n": 23,
+      "count": 226,
+      "rank": 2,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 34,
+      "count": 200,
+      "rank": 29,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 37,
+      "count": 219,
+      "rank": 8,
+      "draws_since_seen": 2
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 175,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L20",
+   "strategy": "recency",
+   "strategy_name": "Recency-weighted random",
+   "main": [
+    10,
+    13,
+    17,
+    21,
+    50
+   ],
+   "stars": [
+    2,
+    8
+   ],
+   "rationale": "Weighted random selection using exponentially-decayed frequencies (half-life 50 draws), so recent draws count more than old ones.",
+   "stats": {
+    "sum": 111,
+    "sum_percentile": 28,
+    "odd": 3,
+    "even": 2,
+    "low": 4,
+    "high": 1,
+    "span": 40,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 13,
+      "count": 206,
+      "rank": 18,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 21,
+      "count": 216,
+      "rank": 9,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 186,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L21",
+   "strategy": "recency",
+   "strategy_name": "Recency-weighted random",
+   "main": [
+    7,
+    8,
+    17,
+    49,
+    50
+   ],
+   "stars": [
+    5,
+    12
+   ],
+   "rationale": "Weighted random selection using exponentially-decayed frequencies (half-life 50 draws), so recent draws count more than old ones.",
+   "stats": {
+    "sum": 131,
+    "sum_percentile": 52,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 43,
+    "consecutive_pairs": 2,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 7,
+      "count": 207,
+      "rank": 16,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 8,
+      "count": 194,
+      "rank": 34,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 49,
+      "count": 203,
+      "rank": 24,
+      "draws_since_seen": 7
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 5,
+      "count": 359,
+      "rank_era_adjusted": 8,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 3,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 150,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L22",
+   "strategy": "monte_carlo",
+   "strategy_name": "Monte Carlo typicality",
+   "main": [
+    6,
+    21,
+    25,
+    39,
+    42
+   ],
+   "stars": [
+    7,
+    10
+   ],
+   "rationale": "Monte Carlo search: 200 random lines simulated, each scored by how typical its sum, spread, odd/even and low/high profile is in the historical record; the most typical line is kept.",
+   "stats": {
+    "sum": 133,
+    "sum_percentile": 55,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 36,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 6,
+      "count": 193,
+      "rank": 35,
+      "draws_since_seen": 50
+     },
+     {
+      "n": 21,
+      "count": 216,
+      "rank": 9,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 25,
+      "count": 211,
+      "rank": 12,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 42,
+      "count": 225,
+      "rank": 3,
+      "draws_since_seen": 15
+     }
+    ],
+    "stars": [
+     {
+      "n": 7,
+      "count": 352,
+      "rank_era_adjusted": 10,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 10,
+      "count": 290,
+      "rank_era_adjusted": 4,
+      "draws_since_seen": 4
+     }
+    ],
+    "popularity": 2,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 157,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L23",
+   "strategy": "monte_carlo",
+   "strategy_name": "Monte Carlo typicality",
+   "main": [
+    11,
+    16,
+    20,
+    37,
+    49
+   ],
+   "stars": [
+    7,
+    11
+   ],
+   "rationale": "Monte Carlo search: 200 random lines simulated, each scored by how typical its sum, spread, odd/even and low/high profile is in the historical record; the most typical line is kept.",
+   "stats": {
+    "sum": 133,
+    "sum_percentile": 55,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 38,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 16,
+      "count": 200,
+      "rank": 27,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 20,
+      "count": 204,
+      "rank": 23,
+      "draws_since_seen": 20
+     },
+     {
+      "n": 37,
+      "count": 219,
+      "rank": 8,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 49,
+      "count": 203,
+      "rank": 24,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 7,
+      "count": 352,
+      "rank_era_adjusted": 10,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 2,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 165,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L24",
+   "strategy": "monte_carlo",
+   "strategy_name": "Monte Carlo typicality",
+   "main": [
+    9,
+    19,
+    21,
+    36,
+    46
+   ],
+   "stars": [
+    4,
+    6
+   ],
+   "rationale": "Monte Carlo search: 200 random lines simulated, each scored by how typical its sum, spread, odd/even and low/high profile is in the historical record; the most typical line is kept.",
+   "stats": {
+    "sum": 131,
+    "sum_percentile": 52,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 37,
+    "consecutive_pairs": 0,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 9,
+      "count": 187,
+      "rank": 42,
+      "draws_since_seen": 17
+     },
+     {
+      "n": 19,
+      "count": 221,
+      "rank": 6,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 21,
+      "count": 216,
+      "rank": 9,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 36,
+      "count": 188,
+      "rank": 39,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 46,
+      "count": 178,
+      "rank": 48,
+      "draws_since_seen": 9
+     }
+    ],
+    "stars": [
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 153,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L25",
+   "strategy": "momentum",
+   "strategy_name": "Short-term momentum",
+   "main": [
+    15,
+    32,
+    38,
+    39,
+    47
+   ],
+   "stars": [
+    2,
+    3
+   ],
+   "rationale": "Favours numbers drawn more often than expected over the last 50 draws ('hot streaks'). Tests whether short-term trends persist.",
+   "stats": {
+    "sum": 171,
+    "sum_percentile": 92,
+    "odd": 3,
+    "even": 2,
+    "low": 1,
+    "high": 4,
+    "span": 32,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 15,
+      "count": 206,
+      "rank": 19,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 32,
+      "count": 183,
+      "rank": 44,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 38,
+      "count": 205,
+      "rank": 22,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 47,
+      "count": 190,
+      "rank": 38,
+      "draws_since_seen": 12
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 155,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L26",
+   "strategy": "momentum",
+   "strategy_name": "Short-term momentum",
+   "main": [
+    10,
+    16,
+    37,
+    38,
+    50
+   ],
+   "stars": [
+    10,
+    12
+   ],
+   "rationale": "Favours numbers drawn more often than expected over the last 50 draws ('hot streaks'). Tests whether short-term trends persist.",
+   "stats": {
+    "sum": 151,
+    "sum_percentile": 77,
+    "odd": 1,
+    "even": 4,
+    "low": 2,
+    "high": 3,
+    "span": 40,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 16,
+      "count": 200,
+      "rank": 27,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 37,
+      "count": 219,
+      "rank": 8,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 38,
+      "count": 205,
+      "rank": 22,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 10,
+      "count": 290,
+      "rank_era_adjusted": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 155,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L27",
+   "strategy": "momentum",
+   "strategy_name": "Short-term momentum",
+   "main": [
+    2,
+    8,
+    37,
+    39,
+    48
+   ],
+   "stars": [
+    3,
+    8
+   ],
+   "rationale": "Favours numbers drawn more often than expected over the last 50 draws ('hot streaks'). Tests whether short-term trends persist.",
+   "stats": {
+    "sum": 134,
+    "sum_percentile": 56,
+    "odd": 2,
+    "even": 3,
+    "low": 2,
+    "high": 3,
+    "span": 46,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 2,
+      "count": 187,
+      "rank": 41,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 8,
+      "count": 194,
+      "rank": 34,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 37,
+      "count": 219,
+      "rank": 8,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 48,
+      "count": 200,
+      "rank": 31,
+      "draws_since_seen": 9
+     }
+    ],
+    "stars": [
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 158,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L28",
+   "strategy": "ensemble",
+   "strategy_name": "Ensemble vote",
+   "main": [
+    4,
+    7,
+    28,
+    43,
+    45
+   ],
+   "stars": [
+    1,
+    2
+   ],
+   "rationale": "Ensemble: nine strategies each propose a line; numbers are then drawn in proportion to how many strategies voted for them.",
+   "stats": {
+    "sum": 127,
+    "sum_percentile": 48,
+    "odd": 3,
+    "even": 2,
+    "low": 2,
+    "high": 3,
+    "span": 41,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 7,
+      "count": 207,
+      "rank": 16,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 43,
+      "count": 182,
+      "rank": 45,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 45,
+      "count": 211,
+      "rank": 13,
+      "draws_since_seen": 10
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 3,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 154,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L29",
+   "strategy": "ensemble",
+   "strategy_name": "Ensemble vote",
+   "main": [
+    7,
+    10,
+    13,
+    24,
+    48
+   ],
+   "stars": [
+    2,
+    8
+   ],
+   "rationale": "Ensemble: nine strategies each propose a line; numbers are then drawn in proportion to how many strategies voted for them.",
+   "stats": {
+    "sum": 102,
+    "sum_percentile": 20,
+    "odd": 2,
+    "even": 3,
+    "low": 4,
+    "high": 1,
+    "span": 41,
+    "consecutive_pairs": 0,
+    "primes": 2,
+    "numbers": [
+     {
+      "n": 7,
+      "count": 207,
+      "rank": 16,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 13,
+      "count": 206,
+      "rank": 18,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 24,
+      "count": 205,
+      "rank": 21,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 48,
+      "count": 200,
+      "rank": 31,
+      "draws_since_seen": 9
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 17,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 167,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L30",
+   "strategy": "ensemble",
+   "strategy_name": "Ensemble vote",
+   "main": [
+    10,
+    11,
+    33,
+    40,
+    44
+   ],
+   "stars": [
+    1,
+    12
+   ],
+   "rationale": "Ensemble: nine strategies each propose a line; numbers are then drawn in proportion to how many strategies voted for them.",
+   "stats": {
+    "sum": 138,
+    "sum_percentile": 62,
+    "odd": 2,
+    "even": 3,
+    "low": 2,
+    "high": 3,
+    "span": 34,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 10,
+      "count": 221,
+      "rank": 4,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 33,
+      "count": 175,
+      "rank": 49,
+      "draws_since_seen": 16
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     },
+     {
+      "n": 44,
+      "count": 230,
+      "rank": 1,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 153,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L31",
+   "strategy": "anti_popular",
+   "strategy_name": "Anti-popular (jackpot-sharing aware)",
+   "main": [
+    4,
+    28,
+    38,
+    39,
+    47
+   ],
+   "stars": [
+    6,
+    11
+   ],
+   "rationale": "Random lines screened to avoid patterns other players commonly pick (birthdays, sequences, repeats of past winners). Same odds of winning; aims to reduce the chance of sharing a prize.",
+   "stats": {
+    "sum": 156,
+    "sum_percentile": 82,
+    "odd": 2,
+    "even": 3,
+    "low": 1,
+    "high": 4,
+    "span": 43,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 38,
+      "count": 205,
+      "rank": 22,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 47,
+      "count": 190,
+      "rank": 38,
+      "draws_since_seen": 12
+     }
+    ],
+    "stars": [
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 135,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L32",
+   "strategy": "anti_popular",
+   "strategy_name": "Anti-popular (jackpot-sharing aware)",
+   "main": [
+    11,
+    12,
+    27,
+    36,
+    40
+   ],
+   "stars": [
+    3,
+    6
+   ],
+   "rationale": "Random lines screened to avoid patterns other players commonly pick (birthdays, sequences, repeats of past winners). Same odds of winning; aims to reduce the chance of sharing a prize.",
+   "stats": {
+    "sum": 126,
+    "sum_percentile": 47,
+    "odd": 2,
+    "even": 3,
+    "low": 2,
+    "high": 3,
+    "span": 29,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 202,
+      "rank": 25,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 27,
+      "count": 207,
+      "rank": 17,
+      "draws_since_seen": 10
+     },
+     {
+      "n": 36,
+      "count": 188,
+      "rank": 39,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     }
+    ],
+    "stars": [
+     {
+      "n": 3,
+      "count": 390,
+      "rank_era_adjusted": 2,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 159,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L33",
+   "strategy": "anti_popular",
+   "strategy_name": "Anti-popular (jackpot-sharing aware)",
+   "main": [
+    4,
+    22,
+    28,
+    39,
+    42
+   ],
+   "stars": [
+    6,
+    12
+   ],
+   "rationale": "Random lines screened to avoid patterns other players commonly pick (birthdays, sequences, repeats of past winners). Same odds of winning; aims to reduce the chance of sharing a prize.",
+   "stats": {
+    "sum": 135,
+    "sum_percentile": 58,
+    "odd": 1,
+    "even": 4,
+    "low": 2,
+    "high": 3,
+    "span": 38,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 22,
+      "count": 160,
+      "rank": 50,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 28,
+      "count": 192,
+      "rank": 36,
+      "draws_since_seen": 27
+     },
+     {
+      "n": 39,
+      "count": 200,
+      "rank": 30,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 42,
+      "count": 225,
+      "rank": 3,
+      "draws_since_seen": 15
+     }
+    ],
+    "stars": [
+     {
+      "n": 6,
+      "count": 360,
+      "rank_era_adjusted": 7,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 12,
+      "count": 185,
+      "rank_era_adjusted": 5,
+      "draws_since_seen": 5
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 139,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L34",
+   "strategy": "coverage",
+   "strategy_name": "Coverage design (wheel)",
+   "main": [
+    12,
+    15,
+    18,
+    35,
+    38
+   ],
+   "stars": [
+    8,
+    9
+   ],
+   "rationale": "Line 1 of a coverage design: the 3 lines share no main numbers, so together they cover 15 different numbers. This does not change any line's odds, but makes it more likely that at least one line matches something.",
+   "stats": {
+    "sum": 118,
+    "sum_percentile": 36,
+    "odd": 2,
+    "even": 3,
+    "low": 3,
+    "high": 2,
+    "span": 26,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 12,
+      "count": 202,
+      "rank": 25,
+      "draws_since_seen": 6
+     },
+     {
+      "n": 15,
+      "count": 206,
+      "rank": 19,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 18,
+      "count": 179,
+      "rank": 47,
+      "draws_since_seen": 11
+     },
+     {
+      "n": 35,
+      "count": 212,
+      "rank": 11,
+      "draws_since_seen": 9
+     },
+     {
+      "n": 38,
+      "count": 205,
+      "rank": 22,
+      "draws_since_seen": 6
+     }
+    ],
+    "stars": [
+     {
+      "n": 8,
+      "count": 381,
+      "rank_era_adjusted": 3,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 9,
+      "count": 367,
+      "rank_era_adjusted": 6,
+      "draws_since_seen": 4
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 154,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L35",
+   "strategy": "coverage",
+   "strategy_name": "Coverage design (wheel)",
+   "main": [
+    6,
+    14,
+    24,
+    36,
+    50
+   ],
+   "stars": [
+    2,
+    11
+   ],
+   "rationale": "Line 2 of a coverage design: the 3 lines share no main numbers, so together they cover 15 different numbers. This does not change any line's odds, but makes it more likely that at least one line matches something.",
+   "stats": {
+    "sum": 130,
+    "sum_percentile": 51,
+    "odd": 0,
+    "even": 5,
+    "low": 3,
+    "high": 2,
+    "span": 44,
+    "consecutive_pairs": 0,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 6,
+      "count": 193,
+      "rank": 35,
+      "draws_since_seen": 50
+     },
+     {
+      "n": 14,
+      "count": 208,
+      "rank": 14,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 24,
+      "count": 205,
+      "rank": 21,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 36,
+      "count": 188,
+      "rank": 39,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 50,
+      "count": 215,
+      "rank": 10,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 11,
+      "count": 271,
+      "rank_era_adjusted": 9,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 0,
+    "popularity_reasons": [
+     "no common player-selection pattern detected"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 150,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L36",
+   "strategy": "coverage",
+   "strategy_name": "Coverage design (wheel)",
+   "main": [
+    2,
+    11,
+    17,
+    29,
+    44
+   ],
+   "stars": [
+    1,
+    5
+   ],
+   "rationale": "Line 3 of a coverage design: the 3 lines share no main numbers, so together they cover 15 different numbers. This does not change any line's odds, but makes it more likely that at least one line matches something.",
+   "stats": {
+    "sum": 103,
+    "sum_percentile": 21,
+    "odd": 3,
+    "even": 2,
+    "low": 3,
+    "high": 2,
+    "span": 42,
+    "consecutive_pairs": 0,
+    "primes": 4,
+    "numbers": [
+     {
+      "n": 2,
+      "count": 187,
+      "rank": 41,
+      "draws_since_seen": 4
+     },
+     {
+      "n": 11,
+      "count": 196,
+      "rank": 33,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 17,
+      "count": 221,
+      "rank": 5,
+      "draws_since_seen": 5
+     },
+     {
+      "n": 29,
+      "count": 219,
+      "rank": 7,
+      "draws_since_seen": 36
+     },
+     {
+      "n": 44,
+      "count": 230,
+      "rank": 1,
+      "draws_since_seen": 7
+     }
+    ],
+    "stars": [
+     {
+      "n": 1,
+      "count": 344,
+      "rank_era_adjusted": 11,
+      "draws_since_seen": 8
+     },
+     {
+      "n": 5,
+      "count": 359,
+      "rank_era_adjusted": 8,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 4,
+     "would_have_won_prizes": 184,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L37",
+   "strategy": "random",
+   "strategy_name": "Pure random (control)",
+   "main": [
+    4,
+    9,
+    25,
+    26,
+    32
+   ],
+   "stars": [
+    2,
+    4
+   ],
+   "rationale": "Pure uniform random selection (control). Every line equally likely - like a Lucky Dip.",
+   "stats": {
+    "sum": 96,
+    "sum_percentile": 15,
+    "odd": 2,
+    "even": 3,
+    "low": 3,
+    "high": 2,
+    "span": 28,
+    "consecutive_pairs": 1,
+    "primes": 0,
+    "numbers": [
+     {
+      "n": 4,
+      "count": 201,
+      "rank": 26,
+      "draws_since_seen": 23
+     },
+     {
+      "n": 9,
+      "count": 187,
+      "rank": 42,
+      "draws_since_seen": 17
+     },
+     {
+      "n": 25,
+      "count": 211,
+      "rank": 12,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 26,
+      "count": 208,
+      "rank": 15,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 32,
+      "count": 183,
+      "rank": 44,
+      "draws_since_seen": 2
+     }
+    ],
+    "stars": [
+     {
+      "n": 2,
+      "count": 398,
+      "rank_era_adjusted": 1,
+      "draws_since_seen": 1
+     },
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     }
+    ],
+    "popularity": 14,
+    "popularity_reasons": [
+     "four numbers in the 1-31 birthday range"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 150,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L38",
+   "strategy": "random",
+   "strategy_name": "Pure random (control)",
+   "main": [
+    13,
+    20,
+    22,
+    24,
+    25
+   ],
+   "stars": [
+    4,
+    5
+   ],
+   "rationale": "Pure uniform random selection (control). Every line equally likely - like a Lucky Dip.",
+   "stats": {
+    "sum": 104,
+    "sum_percentile": 22,
+    "odd": 2,
+    "even": 3,
+    "low": 5,
+    "high": 0,
+    "span": 12,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 13,
+      "count": 206,
+      "rank": 18,
+      "draws_since_seen": 12
+     },
+     {
+      "n": 20,
+      "count": 204,
+      "rank": 23,
+      "draws_since_seen": 20
+     },
+     {
+      "n": 22,
+      "count": 160,
+      "rank": 50,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 24,
+      "count": 205,
+      "rank": 21,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 25,
+      "count": 211,
+      "rank": 12,
+      "draws_since_seen": 1
+     }
+    ],
+    "stars": [
+     {
+      "n": 4,
+      "count": 317,
+      "rank_era_adjusted": 12,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 5,
+      "count": 359,
+      "rank_era_adjusted": 8,
+      "draws_since_seen": 3
+     }
+    ],
+    "popularity": 30,
+    "popularity_reasons": [
+     "all five numbers are 31 or lower (birthday range)"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 144,
+     "draws_checked": 2007
+    }
+   }
+  },
+  {
+   "id": "L39",
+   "strategy": "random",
+   "strategy_name": "Pure random (control)",
+   "main": [
+    20,
+    22,
+    30,
+    40,
+    41
+   ],
+   "stars": [
+    5,
+    7
+   ],
+   "rationale": "Pure uniform random selection (control). Every line equally likely - like a Lucky Dip.",
+   "stats": {
+    "sum": 153,
+    "sum_percentile": 79,
+    "odd": 1,
+    "even": 4,
+    "low": 2,
+    "high": 3,
+    "span": 21,
+    "consecutive_pairs": 1,
+    "primes": 1,
+    "numbers": [
+     {
+      "n": 20,
+      "count": 204,
+      "rank": 23,
+      "draws_since_seen": 20
+     },
+     {
+      "n": 22,
+      "count": 160,
+      "rank": 50,
+      "draws_since_seen": 2
+     },
+     {
+      "n": 30,
+      "count": 200,
+      "rank": 28,
+      "draws_since_seen": 15
+     },
+     {
+      "n": 40,
+      "count": 180,
+      "rank": 46,
+      "draws_since_seen": 35
+     },
+     {
+      "n": 41,
+      "count": 184,
+      "rank": 43,
+      "draws_since_seen": 10
+     }
+    ],
+    "stars": [
+     {
+      "n": 5,
+      "count": 359,
+      "rank_era_adjusted": 8,
+      "draws_since_seen": 3
+     },
+     {
+      "n": 7,
+      "count": 352,
+      "rank_era_adjusted": 10,
+      "draws_since_seen": 12
+     }
+    ],
+    "popularity": 20,
+    "popularity_reasons": [
+     "three or more numbers share a last digit",
+     "several multiples of 5 or 7"
+    ],
+    "historical_matches": {
+     "best_main_match": 3,
+     "would_have_won_prizes": 145,
+     "draws_checked": 2007
+    }
+   }
+  }
+ ],
+ "shortlist": {
+  "primary": [
+   "L31",
+   "L18",
+   "L19",
+   "L02",
+   "L35"
+  ],
+  "alternatives": [
+   "L32",
+   "L16",
+   "L21",
+   "L01",
+   "L34",
+   "L04",
+   "L24",
+   "L13",
+   "L30",
+   "L37",
+   "L25",
+   "L11",
+   "L07"
+  ],
+  "method": "Strategies are ranked by their walk-forward backtest result (prize-winning rate vs. the exact theoretical rate, as a z-score). Strategies significantly WORSE than random are excluded; the pure-random control is shown as an alternative. From each of the top five strategies the line with the lowest popularity score is chosen, preferring lines that overlap least with lines already picked. Because no ranking is statistically reliable unless marked significant, all lines have the same chance of winning; the shortlist mainly reduces the chance of sharing a prize and spreads coverage across different numbers."
+ },
+ "strategy_ranking": [
+  {
+   "strategy": "anti_popular",
+   "name": "Anti-popular (jackpot-sharing aware)",
+   "backtest_z": 1.032,
+   "backtest_prize_rate": 0.08184143222506395,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 1
+  },
+  {
+   "strategy": "pairs",
+   "name": "Pair co-occurrence",
+   "backtest_z": 0.465,
+   "backtest_prize_rate": 0.07979539641943734,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 2
+  },
+  {
+   "strategy": "recency",
+   "name": "Recency-weighted random",
+   "backtest_z": 0.423,
+   "backtest_prize_rate": 0.07962489343563513,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 3
+  },
+  {
+   "strategy": "frequency",
+   "name": "Frequency-weighted",
+   "backtest_z": 0.407,
+   "backtest_prize_rate": 0.07962489343563513,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 4
+  },
+  {
+   "strategy": "coverage",
+   "name": "Coverage design (wheel)",
+   "backtest_z": 0.196,
+   "backtest_prize_rate": 0.07877237851662404,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 5
+  },
+  {
+   "strategy": "overdue",
+   "name": "Overdue / cold numbers",
+   "backtest_z": 0.081,
+   "backtest_prize_rate": 0.0784313725490196,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 6
+  },
+  {
+   "strategy": "monte_carlo",
+   "name": "Monte Carlo typicality",
+   "backtest_z": -0.249,
+   "backtest_prize_rate": 0.07723785166240409,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 7
+  },
+  {
+   "strategy": "profile",
+   "name": "Historical distribution profile",
+   "backtest_z": -0.348,
+   "backtest_prize_rate": 0.07689684569479965,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 8
+  },
+  {
+   "strategy": "ensemble",
+   "name": "Ensemble vote",
+   "backtest_z": -0.499,
+   "backtest_prize_rate": 0.07638533674339301,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 9
+  },
+  {
+   "strategy": "random",
+   "name": "Pure random (control)",
+   "backtest_z": -0.809,
+   "backtest_prize_rate": 0.07536231884057971,
+   "significant": false,
+   "p_holm": 0.418726801498968,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 10
+  },
+  {
+   "strategy": "momentum",
+   "name": "Short-term momentum",
+   "backtest_z": -0.936,
+   "backtest_prize_rate": 0.07468030690537085,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 11
+  },
+  {
+   "strategy": "low_high",
+   "name": "Balanced low/high",
+   "backtest_z": -1.07,
+   "backtest_prize_rate": 0.07450980392156863,
+   "significant": false,
+   "p_holm": 1.0,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 12
+  },
+  {
+   "strategy": "odd_even",
+   "name": "Balanced odd/even",
+   "backtest_z": -1.926,
+   "backtest_prize_rate": 0.07161125319693094,
+   "significant": false,
+   "p_holm": 0.6499031323008291,
+   "significantly_worse": false,
+   "live": null,
+   "rank": 13
+  }
+ ],
+ "limitations": [
+  "EuroMillions draws are random and independent. No method can predict them; every line has the same 1 in 139,838,160 chance of winning the jackpot.",
+  "Strategy rankings come from walk-forward backtests. Unless a strategy is marked significant after multiple-comparison correction, differences between strategies are consistent with luck.",
+  "The 'popularity' score is a heuristic based on documented player behaviour. It may reduce the chance of sharing a jackpot if you win, but it does not change the chance of winning.",
+  "The expected return of any EuroMillions ticket is well below its price. Play only for entertainment and within a budget."
+ ],
+ "prev_hash": null,
+ "hash": "ecb87b868822953ab0d8be1881c4078271673e744724e2e6c6ad043ba8d1cc6f"
+}

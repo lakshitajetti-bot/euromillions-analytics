@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EuroStats">
+<title>EuroMillions Analytics</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" aria-label="Main navigation">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">&#9733;</span><span>EuroStats<small>Personal analytics</small></span></div>
+    <nav class="nav">
+      <a href="#dashboard" data-route="dashboard"><span class="ico" aria-hidden="true">&#9638;</span><span class="lbl-long">Dashboard</span><span class="lbl-short">Home</span></a>
+      <a href="#generator" data-route="generator"><span class="ico" aria-hidden="true">&#9881;</span><span class="lbl-long">Generator</span><span class="lbl-short">Generate</span></a>
+      <a href="#statistics" data-route="statistics"><span class="ico" aria-hidden="true">&#9636;</span><span class="lbl-long">Statistics</span><span class="lbl-short">Stats</span></a>
+      <a href="#history" data-route="history"><span class="ico" aria-hidden="true">&#9776;</span><span class="lbl-long">History</span><span class="lbl-short">History</span></a>
+      <a href="#strategies" data-route="strategies"><span class="ico" aria-hidden="true">&#9878;</span><span class="lbl-long">Strategies</span><span class="lbl-short">Strategy</span></a>
+      <a href="#automation" data-route="automation"><span class="ico" aria-hidden="true">&#8635;</span><span class="lbl-long">Automation</span><span class="lbl-short">Status</span></a>
+      <a href="#method" data-route="method"><span class="ico" aria-hidden="true">&#9432;</span><span class="lbl-long">Method</span><span class="lbl-short">Method</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">Theme</button>
+      <p class="muted small">Draws are random. No method changes the odds of winning.</p>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <div class="loading" id="loading">Loading data&hellip;</div>
+  </main>
+</div>
+<div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

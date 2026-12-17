@@ -1,0 +1,130 @@
+{
+ "runs": [
+  {
+   "at": "2026-12-17T21:47:08+00:00",
+   "at_uk": "2026-12-17T21:47:08+00:00",
+   "mode": "generate",
+   "event": "local",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2001, added 0, confirmed 0, conflicts 0",
+    "euro-millions.com: received 100, added 0, confirmed 0, conflicts 0",
+    "evaluate: 0 draws evaluated",
+    "analysis: 36 tests, 0 significant after correction",
+    "backtest: 1955 draws, any significant = False",
+    "generate: sealed 39 lines for 2026-12-18 (hash ecb87b868822)",
+    "evaluate: 0 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
+  }
+ ],
+ "sources": {
+  "national-lottery": {
+   "last_ok": "2026-12-17T21:47:08+00:00",
+   "last_result": {
+    "source": "national-lottery",
+    "at": "2026-12-17T21:47:08+00:00",
+    "received": 1,
+    "added": 0,
+    "confirmed": 0,
+    "enriched": 0,
+    "conflicts": 0,
+    "quarantined": 0,
+    "corrected": 0,
+    "ignored_by_corrections": 0
+   },
+   "raw": {
+    "file": "data/raw/national_lottery.xml",
+    "sha256": "3198362e9d938b52c2041ecf6f4954e5406154b66056a0b722c5a4c68d3bdd5e",
+    "fetched_at": "2026-12-17T21:47:08+00:00",
+    "bytes": 3495
+   },
+   "last_error": null
+  },
+  "win2day": {
+   "last_ok": "2026-12-17T21:47:08+00:00",
+   "last_result": {
+    "source": "win2day",
+    "at": "2026-12-17T21:47:08+00:00",
+    "received": 2001,
+    "added": 0,
+    "confirmed": 0,
+    "enriched": 0,
+    "conflicts": 0,
+    "quarantined": 0,
+    "corrected": 0,
+    "ignored_by_corrections": 5
+   },
+   "raw": {
+    "file": "data/raw/archive_results.csv",
+    "sha256": "5949494bfdd1331271f1f8ec246874230c8c053aa21b84c4ed9f4030c30b34d4",
+    "fetched_at": "2026-12-17T21:47:08+00:00",
+    "bytes": 61053
+   },
+   "last_error": null
+  },
+  "euro-millions.com": {
+   "last_ok": "2026-12-17T21:47:10+00:00",
+   "last_result": {
+    "source": "euro-millions.com",
+    "at": "2026-12-17T21:47:10+00:00",
+    "received": 100,
+    "added": 0,
+    "confirmed": 0,
+    "enriched": 0,
+    "conflicts": 0,
+    "quarantined": 0,
+    "corrected": 0,
+    "ignored_by_corrections": 0
+   },
+   "raw": {
+    "years": [
+     2026
+    ],
+    "errors": [],
+    "fetched_at": "2026-12-17T21:47:10+00:00"
+   },
+   "last_error": null
+  }
+ },
+ "alerts": [],
+ "data_health": {
+  "complete_vs_official_sequence": true,
+  "latest_official_draw_number": 2007,
+  "draws": 2007,
+  "first": "2004-02-13",
+  "last": "2026-12-15",
+  "expected_regular_draws": 2007,
+  "missing_regular_draws": [],
+  "off_schedule_dates": [],
+  "quarantined": 0,
+  "conflicts": 0,
+  "with_jackpot_info": 2007,
+  "confirmed_by_uk_official": 1,
+  "confirmed_by_multiple_sources": 1996,
+  "suspect": []
+ },
+ "last_data_import": "2026-12-17T21:47:10+00:00",
+ "last_results_check": "2026-12-17T21:47:43+00:00",
+ "last_analysis": "2026-12-17T21:47:43+00:00",
+ "last_analysis_draw": "2026-12-15",
+ "last_generation": {
+  "at": "2026-12-17T21:47:43+00:00",
+  "draw_date": "2026-12-18",
+  "trigger": "manual",
+  "lines": 39
+ },
+ "next_draw": "2026-12-18",
+ "next_generation_uk": "2026-12-21T09:00:00+00:00",
+ "ledger": {
+  "ok": true,
+  "batches": 1,
+  "problems": [],
+  "head": "ecb87b868822953ab0d8be1881c4078271673e744724e2e6c6ad043ba8d1cc6f"
+ },
+ "last_run": "2026-12-17T21:47:08+00:00",
+ "last_success": "2026-12-17T21:47:08+00:00",
+ "automation_status": "healthy",
+ "open_errors": []
+}

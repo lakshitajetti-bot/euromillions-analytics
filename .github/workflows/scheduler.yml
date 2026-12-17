@@ -1,0 +1,101 @@
+name: Scheduler
+
+# All times are UTC. The engine converts to UK time itself (GMT/BST aware), so it is
+# safe for the workflow to fire at several UTC times: it only generates once per draw.
+on:
+  schedule:
+    # Monday & Thursday: 08:00 UTC (= 09:00 BST in summer) and 09:00 UTC (= 09:00 GMT in winter)
+    - cron: "0 8 * * 1,4"
+    - cron: "0 9 * * 1,4"
+    # Monday & Thursday catch-ups in case GitHub delays or drops a scheduled run
+    - cron: "25 10 * * 1,4"
+    - cron: "40 13 * * 1,4"
+    # Tuesday & Friday morning: last-chance catch-up generation before the draw
+    - cron: "37 6 * * 2,5"
+    # Tuesday & Friday night + Wednesday & Saturday: collect results and score recommendations
+    - cron: "15 22 * * 2,5"
+    - cron: "50 23 * * 2,5"
+    - cron: "23 6 * * 3,6"
+    - cron: "7 12 * * 3,6"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto = normal run; generate = make recommendations for the next draw now; full = also re-run all analysis"
+        type: choice
+        options: [auto, generate, full]
+        default: auto
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: scheduler
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pipeline (update data, analyse, generate, evaluate)
+        id: pipeline
+        continue-on-error: true
+        run: python -m engine.pipeline auto --mode "${{ github.event.inputs.mode || 'auto' }}"
+
+      - name: Guard - sealed recommendations must never change
+        run: |
+          changed=$(git status --porcelain -- data/predictions | grep -v '^??' || true)
+          if [ -n "$changed" ]; then
+            echo "::error::Sealed recommendation files were modified: $changed"
+            git checkout -- data/predictions
+            exit 1
+          fi
+
+      - name: Commit data
+        run: |
+          git config user.name "eurostats-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "data: automated update $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3 4; do git push && break; sleep $((i*5)); git pull --rebase; done
+          fi
+
+      - name: Build site
+        run: python -m engine.site_build
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Notify on failure (opens or updates a GitHub issue, which emails you)
+        if: steps.pipeline.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          body=$(python -c "import json;s=json.load(open('data/status.json'));print('Automation run at ' + s['last_run'] + ' reported problems:\n\n- ' + '\n- '.join(s.get('open_errors') or ['unknown error']) + '\n\nRun log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n\nThe site shows this on the Automation page. This issue can be closed once a later run succeeds.')")
+          num=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=automation-failure" --jq '.[0].number // empty')
+          if [ -n "$num" ]; then
+            gh api "repos/${{ github.repository }}/issues/$num/comments" -f body="$body" > /dev/null
+          else
+            gh api "repos/${{ github.repository }}/issues" -f title="EuroStats automation needs attention" -f body="$body" -f "labels[]=automation-failure" > /dev/null
+          fi
+          exit 1
