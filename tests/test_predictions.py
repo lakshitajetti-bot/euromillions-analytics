@@ -16,7 +16,12 @@ class PredictionTest(unittest.TestCase):
         target = dt.date.fromisoformat(self.draws[100]["date"])
         b = predictions.generate(self.draws, target, None, None, "test")
         self.assertEqual(b["data_snapshot"]["draws_used"], 100)   # only draws BEFORE the target date
-        self.assertEqual(len(b["lines"]), predictions.LINES_PER_STRATEGY * 13)
+        self.assertEqual(len(b["lines"]), predictions.LINES_PER_STRATEGY * 13 + predictions.PRIMARY_SIZE)
+        prim = [l for l in b["lines"] if l["id"] in b["shortlist"]["primary"]]
+        mains = [n for l in prim for n in l["main"]]
+        stars = [n for l in prim for n in l["stars"]]
+        self.assertEqual(len(set(mains)), 25)    # no shared main numbers
+        self.assertEqual(len(set(stars)), 10)    # no shared Lucky Stars
         self.assertEqual(len(b["shortlist"]["primary"]), predictions.PRIMARY_SIZE)
         keys = {(tuple(l["main"]), tuple(l["stars"])) for l in b["lines"]}
         self.assertEqual(len(keys), len(b["lines"]))
@@ -52,7 +57,7 @@ class PredictionTest(unittest.TestCase):
         # evaluation never modifies the sealed files
         self.assertTrue(predictions.verify_chain()["ok"])
 
-    def test_shortlist_excludes_significantly_worse(self):
+    def test_alternatives_exclude_significantly_worse(self):
         bt = {"strategies": {sid: {"prize": {"z": 0.0}, "significant": False} for sid in
                              ["frequency", "overdue", "odd_even", "low_high", "profile", "pairs", "recency",
                               "monte_carlo", "momentum", "ensemble", "anti_popular", "coverage", "random"]}}
@@ -61,10 +66,10 @@ class PredictionTest(unittest.TestCase):
         target = dt.date.fromisoformat(self.draws[110]["date"])
         b = predictions.generate(self.draws, target, bt, None, "test")
         strategies = {l["id"]: l["strategy"] for l in b["lines"]}
-        prim = [strategies[i] for i in b["shortlist"]["primary"]]
-        self.assertEqual(prim[0], "frequency")
-        self.assertNotIn("overdue", prim)
-        self.assertNotIn("random", prim)
+        alts = [strategies[i] for i in b["shortlist"]["alternatives"]]
+        self.assertEqual(alts[0], "frequency")
+        self.assertNotIn("overdue", alts)
+        self.assertTrue(all(strategies[i] == "optimised_shortlist" for i in b["shortlist"]["primary"]))
 
 
 if __name__ == "__main__":

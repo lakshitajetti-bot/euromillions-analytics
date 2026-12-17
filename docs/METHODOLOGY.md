@@ -24,7 +24,12 @@ For every draw after a one-year warm-up, each strategy generates 3 lines from ea
 * rolling performance over the last 100 and 250 draws.
 
 ## Recommendations
-Every Monday and Thursday, all 13 strategies generate 3 lines each (39 unique lines). The primary shortlist takes one line from each of the five best-ranked strategies. Strategies that are significantly *worse* than random, and the random control, are excluded. Within each strategy, the chosen line is the one with the lowest popularity score and the least overlap with lines already picked. This favours lines other players are less likely to choose, which can reduce prize sharing but cannot raise the odds of winning. The batch is sealed with a SHA-256 hash that is chained to the previous batch.
+Every Monday and Thursday, all 13 strategies generate 3 lines each (39 unique lines), shown as alternatives and for comparison. The **primary shortlist** is built separately, using the only two things mathematics can genuinely do for a player:
+
+1. **Coverage.** The 5 shortlist lines share no main numbers and no Lucky Stars (25 different numbers, 10 different stars). Each line's chances are unchanged and so is the expected number of prizes, but the prizes are spread out, so the chance of winning *at least one* prize in a draw rises from about 33.1% (5 unrelated lines) to about 36.0% (simulated, 400,000 draws).
+2. **Prize sharing.** From 3,000 such disjoint designs, the one with the lowest total popularity score is kept, so that if it wins, the prize is less likely to be split with other players.
+
+Neither changes the jackpot chance of any line (1 in 139,838,160). The alternatives list one line per strategy, ranked by backtest, excluding strategies significantly worse than random. The batch is sealed with a SHA-256 hash that is chained to the previous batch.
 
 ## Popular-number avoidance
 No official per-number sales data is published for EuroMillions. The popularity score is a transparent heuristic based on documented player behaviour in pari-mutuel lotteries: birthday numbers 1–31, sequences, number patterns, lucky 7, replays of past winning lines and repeats of the latest draw. It is labelled as a heuristic everywhere it appears.

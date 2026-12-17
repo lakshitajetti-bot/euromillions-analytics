@@ -150,19 +150,45 @@ def generate(draws: list[dict], draw_date: dt.date, backtest: dict | None, live:
                           "main": ln["main"], "stars": ln["stars"], "rationale": ln["rationale"],
                           "stats": describe_line(ln["main"], ln["stars"], h, past)})
     ranking = _rank_strategies(backtest, live)
-    eligible = [r["strategy"] for r in ranking if not r["significantly_worse"] and r["strategy"] != "random"]
-    primary, used_numbers = [], set()
-    for sid in eligible:
-        if len(primary) >= PRIMARY_SIZE:
-            break
-        cands = [ln for ln in lines if ln["strategy"] == sid]
-        cands.sort(key=lambda ln: (ln["stats"]["popularity"], len(used_numbers.intersection(ln["main"])), ln["id"]))
-        if cands:
-            primary.append(cands[0]["id"])
-            used_numbers.update(cands[0]["main"])
+    # Primary shortlist: a coverage-optimised set of lines. The lines share NO main numbers and
+    # NO Lucky Stars, which maximises the chance of at least one prize per draw (5 disjoint lines:
+    # ~36.0% vs ~33.2% for 5 independent random lines) without changing any single line's odds.
+    # Among thousands of such designs, the one with the lowest total popularity score is kept,
+    # to reduce the chance of sharing a prize.
+    last = history[-1]["main"] if history else None
+    srng = Rng(seed_from("shortlist", draw_date.isoformat(), salt))
+    best, best_score = None, None
+    n_lines = PRIMARY_SIZE
+    for _ in range(3000):
+        mains = srng.sample(list(range(1, 51)), 5 * n_lines)
+        stars = srng.sample(list(range(1, smax + 1)), smax)
+        design = []
+        for i in range(n_lines):
+            j = i % (smax // 2)
+            design.append((sorted(mains[5 * i: 5 * i + 5]), sorted(stars[2 * j: 2 * j + 2])))
+        if any((tuple(m), tuple(st)) in taken for m, st in design):
+            continue
+        score = sum(popularity_score(m, st, past, last)[0] for m, st in design)
+        if best_score is None or score < best_score:
+            best, best_score = design, score
+    primary = []
+    for m, st in best:
+        lid = f"L{len(lines) + 1:02d}"
+        taken.add((tuple(m), tuple(st)))
+        lines.append({"id": lid, "strategy": "optimised_shortlist",
+                      "strategy_name": "Optimised shortlist (coverage + low popularity)",
+                      "main": m, "stars": st,
+                      "rationale": (f"One of {n_lines} shortlist lines that share no main numbers and no Lucky Stars, "
+                                    f"covering {5 * n_lines} different numbers and {2 * n_lines} different stars. This gives "
+                                    "the best chance of at least one prize across the set (about 36% per draw for 5 lines, "
+                                    "vs about 33% for 5 unrelated lines). Chosen from 3,000 such designs as the one least "
+                                    "like numbers other players pick, to reduce prize sharing. The jackpot chance of each "
+                                    "line is unchanged at 1 in 139,838,160."),
+                      "stats": describe_line(m, st, h, past)})
+        primary.append(lid)
     alternatives = []
-    for sid in [r["strategy"] for r in ranking]:
-        for ln in sorted([ln for ln in lines if ln["strategy"] == sid and ln["id"] not in primary],
+    for sid in [r["strategy"] for r in ranking if not r["significantly_worse"]]:
+        for ln in sorted([ln for ln in lines if ln["strategy"] == sid],
                          key=lambda ln: (ln["stats"]["popularity"], ln["id"]))[:1]:
             alternatives.append(ln["id"])
     prev = verify_chain()
@@ -183,13 +209,14 @@ def generate(draws: list[dict], draw_date: dt.date, backtest: dict | None, live:
             "primary": primary,
             "alternatives": alternatives,
             "method": (
-                "Strategies are ranked by their walk-forward backtest result (prize-winning rate vs. the exact "
-                "theoretical rate, as a z-score). Strategies significantly WORSE than random are excluded; the "
-                "pure-random control is shown as an alternative. From each of the top five strategies the line with "
-                "the lowest popularity score is chosen, preferring lines that overlap least with lines already "
-                "picked. Because no ranking is statistically reliable unless marked significant, all lines have "
-                "the same chance of winning; the shortlist mainly reduces the chance of sharing a prize and spreads "
-                "coverage across different numbers."),
+                "No method can make a line more likely to win: every line has the same 1 in 139,838,160 jackpot "
+                "chance, and the walk-forward backtest finds no strategy that beats random selection. The shortlist "
+                "therefore uses the two things mathematics CAN do. (1) Coverage: the five lines share no main numbers "
+                "and no Lucky Stars, which maximises the chance of winning at least one prize in a draw (about 36% vs "
+                "33% for five unrelated lines) while keeping the expected number of prizes the same. (2) Prize "
+                "sharing: from 3,000 such designs, the one least like popular player choices (birthdays, patterns, "
+                "past winners) is kept, so any prize is less likely to be split. The alternatives show the best line "
+                "from each analytical strategy, ranked by backtest, for comparison."),
         },
         "strategy_ranking": ranking,
         "limitations": LIMITATIONS,

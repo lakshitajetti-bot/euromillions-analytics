@@ -8,7 +8,7 @@
   var CFG = window.EM_CONFIG || { repo: "" };
   var STRAT_ORDER = ["frequency", "overdue", "odd_even", "low_high", "profile", "pairs", "recency", "monte_carlo",
     "momentum", "ensemble", "anti_popular", "coverage", "random"];
-  var STRAT_NAMES = { frequency: "Frequency-weighted", overdue: "Overdue / cold numbers", odd_even: "Balanced odd/even",
+  var STRAT_NAMES = { optimised_shortlist: "Optimised shortlist", frequency: "Frequency-weighted", overdue: "Overdue / cold numbers", odd_even: "Balanced odd/even",
     low_high: "Balanced low/high", profile: "Historical distribution profile", pairs: "Pair co-occurrence",
     recency: "Recency-weighted random", monte_carlo: "Monte Carlo typicality", momentum: "Short-term momentum",
     ensemble: "Ensemble vote", anti_popular: "Anti-popular", coverage: "Coverage design (wheel)", random: "Pure random (control)" };
@@ -276,7 +276,7 @@
     if (upcoming) h += '<span class="small muted">Generated ' + fmtDateTime(upcoming.generated_at) + " &middot; sealed #" + esc(upcoming.hash.slice(0, 10)) + "</span>";
     h += "</div>";
     if (upcoming) {
-      h += '<p class="small muted">Primary shortlist (' + upcoming.shortlist.primary.length + ' lines). Every line has the same 1 in 139,838,160 jackpot chance; the shortlist favours lines other players are less likely to pick and spreads coverage. <a href="#method">How it works</a></p>';
+      h += '<p class="small muted">Primary shortlist (' + upcoming.shortlist.primary.length + ' lines). Every line has the same 1 in 139,838,160 jackpot chance; these 5 lines share no numbers or stars, which gives the best chance of winning at least one prize (about 36% per draw), and they avoid numbers other players often pick, so a win is less likely to be shared. <a href="#method">How it works</a></p>';
       h += '<div class="line-grid">' + upcoming.shortlist.primary.map(function (id) { return lineCard(lineById(upcoming, id), { primary: true, pending: true }); }).join("") + "</div>";
       h += '<details style="margin-top:14px"><summary>Alternative lines (' + upcoming.shortlist.alternatives.length + ") and all " + upcoming.lines.length + " generated lines</summary>" +
         '<div class="line-grid" style="margin-top:10px">' + upcoming.shortlist.alternatives.map(function (id) { return lineCard(lineById(upcoming, id), { pending: true }); }).join("") + "</div>" +
