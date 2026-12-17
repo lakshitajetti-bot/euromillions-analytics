@@ -240,8 +240,39 @@
       '<div class="line-meta"><span class="small"><b>' + esc(line.id || "") + "</b> &middot; " + esc(line.strategy_name || STRAT_NAMES[line.strategy] || line.strategy) + "</span>" + head + "</div>" +
       balls(line.main, line.stars, res ? { result: true, hitMain: res.matched_main, hitStars: res.matched_stars } : {}) +
       '<div class="line-meta"><span class="tiny muted">Popularity ' + (line.stats ? line.stats.popularity : "?") + "/100 &middot; sum " + (line.stats ? line.stats.sum : "?") + "</span></div>" +
+      (o.draw ? playBtn(o.draw, line) : "") +
       explainHTML(line) + "</div>";
   }
+
+  // ------------------------------------------------------------------ "My tickets" (saved on this device only)
+  var MY_KEY = "em-mytickets";
+  function myTickets() { try { return JSON.parse(localStorage.getItem(MY_KEY) || "[]"); } catch (e) { return []; } }
+  function saveTickets(t) { try { localStorage.setItem(MY_KEY, JSON.stringify(t)); return true; } catch (e) { alert("Could not save on this device (private browsing?)."); return false; } }
+  function ticketKey(draw, m, st) { return draw + "|" + m.join(",") + "|" + st.join(","); }
+  function findTicket(draw, m, st) { var k = ticketKey(draw, m, st), t = myTickets(); for (var i = 0; i < t.length; i++) if (ticketKey(t[i].draw, t[i].main, t[i].stars) === k) return i; return -1; }
+  function playBtn(draw, line) {
+    var on = findTicket(draw, line.main, line.stars) >= 0;
+    return '<button type="button" class="btn ' + (on ? "" : "secondary ") + 'play-btn" data-draw="' + esc(draw) + '" data-main="' + line.main.join(",") + '" data-stars="' + line.stars.join(",") +
+      '" data-src="' + esc((line.id ? line.id + " \u00b7 " : "") + (line.strategy_name || STRAT_NAMES[line.strategy] || "")) + '">' + (on ? "\u2713 I played this line" : "\u2606 I played this line") + "</button>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".play-btn");
+    if (!b) return;
+    var m = b.getAttribute("data-main").split(",").map(Number), st = b.getAttribute("data-stars").split(",").map(Number), d = b.getAttribute("data-draw");
+    var t = myTickets(), i = findTicket(d, m, st);
+    if (i >= 0) t.splice(i, 1); else t.push({ draw: d, main: m, stars: st, src: b.getAttribute("data-src") || "Site line", added: new Date().toISOString() });
+    if (saveTickets(t)) { b.textContent = i >= 0 ? "\u2606 I played this line" : "\u2713 I played this line"; b.classList.toggle("secondary", i >= 0); }
+  });
+  function drawByDate(iso) { var d = D.draws.draws; for (var i = d.length - 1; i >= 0; i--) if (d[i].date === iso) return d[i]; return null; }
+  function ticketResult(t) {
+    var d = drawByDate(t.draw);
+    if (!d) return null;
+    var hm = t.main.filter(function (x) { return d.main.indexOf(x) >= 0; }), hs = t.stars.filter(function (x) { return d.stars.indexOf(x) >= 0; });
+    var tier = prizeTier(hm.length, hs.length), gbp = null;
+    if (tier && d.prizes) d.prizes.forEach(function (p) { if (p.tier === tier) gbp = p.uk_prize_each_gbp; });
+    return { draw: d, hm: hm, hs: hs, tier: tier, gbp: gbp };
+  }
+  function money(x) { return "\u00a3" + x.toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 
   function prizeTable(d) {
     if (!d.prizes) return "";
@@ -277,9 +308,10 @@
     h += "</div>";
     if (upcoming) {
       h += '<p class="small muted">Primary shortlist (' + upcoming.shortlist.primary.length + ' lines). Every line has the same 1 in 139,838,160 jackpot chance; these 5 lines share no numbers or stars, which gives the best chance of winning at least one prize (about 36% per draw), and they avoid numbers other players often pick, so a win is less likely to be shared. <a href="#method">How it works</a></p>';
-      h += '<div class="line-grid">' + upcoming.shortlist.primary.map(function (id) { return lineCard(lineById(upcoming, id), { primary: true, pending: true }); }).join("") + "</div>";
+      h += '<div class="line-grid">' + upcoming.shortlist.primary.map(function (id) { return lineCard(lineById(upcoming, id), { primary: true, pending: true, draw: upcoming.draw_date }); }).join("") + "</div>";
+      h += '<p class="small" style="margin-top:10px">Bought a ticket? Tap <b>\u2606 I played this line</b> on the lines you used, or add your own numbers in <a href="#mine">My tickets</a>. They are checked automatically after the draw.</p>';
       h += '<details style="margin-top:14px"><summary>Alternative lines (' + upcoming.shortlist.alternatives.length + ") and all " + upcoming.lines.length + " generated lines</summary>" +
-        '<div class="line-grid" style="margin-top:10px">' + upcoming.shortlist.alternatives.map(function (id) { return lineCard(lineById(upcoming, id), { pending: true }); }).join("") + "</div>" +
+        '<div class="line-grid" style="margin-top:10px">' + upcoming.shortlist.alternatives.map(function (id) { return lineCard(lineById(upcoming, id), { pending: true, draw: upcoming.draw_date }); }).join("") + "</div>" +
         '<p class="small" style="margin-top:10px"><a href="#history">See every line in Prediction History &rarr;</a></p></details>';
     } else {
       h += '<p class="muted">No recommendations are waiting for a draw. The next set will be generated automatically on <b>' + fmtDateTime((nextGeneration() || new Date()).toISOString()) + "</b>. You can also make lines now in the <a href=\"#generator\">Generator</a>.</p>";
@@ -356,7 +388,7 @@
             lines.map(function (l) { var b = bt[l.strategy]; return [l.id, l.strategy_name, balls(l.main, l.stars, { small: true }), l.stats.sum, l.stats.odd + "/" + l.stats.even, l.stats.low + "/" + l.stats.high, l.stats.popularity, b ? sgn(b.prize.z, 2) : "n/a"]; }), { sortable: true, id: "gTable" }) +
           '<p class="small muted" style="margin-top:8px">Backtest z-scores near zero mean no evidence the strategy differs from random. See <a href="#strategies">Strategies</a>.</p></div>';
       }
-      out += '<div class="line-grid" style="margin-top:16px">' + lines.map(function (l) { return lineCard(l, {}); }).join("") + "</div>";
+      out += '<div class="line-grid" style="margin-top:16px">' + lines.map(function (l) { return lineCard(l, { draw: nextDraw().iso }); }).join("") + "</div>";
       $("#gOut").innerHTML = out;
       makeSortable($("#gTable"));
     }
@@ -710,6 +742,85 @@
     $("#reload").addEventListener("click", function () { load(true); });
   };
 
+  pages.mine = function () {
+    var t = myTickets(), nd = nextDraw().iso, today = todayUK();
+    // draw dates to choose from: next 4 draws + last 8 results
+    var dates = [], d0 = dateObj(nd);
+    for (var k = 0; dates.length < 4 && k < 30; k++) { var dd = new Date(d0.getTime() + k * 864e5), iso = dd.toISOString().slice(0, 10); if (isDrawDay(iso)) dates.push(iso); }
+    var past = D.draws.draws.slice(-8).reverse().map(function (x) { return x.date; }).filter(function (x) { return dates.indexOf(x) < 0; });
+    var played = t.length, won = 0, total = 0, unknown = 0, checked = 0;
+    t.forEach(function (x) { var r = ticketResult(x); if (!r) return; checked++; if (r.tier) { won++; if (r.gbp != null) total += r.gbp; else unknown++; } });
+    var h = '<div class="page-head"><div><h1>My tickets</h1><p class="muted">Record the lines you actually bought. Each one is checked against the official result automatically.</p></div></div>';
+    h += '<div class="grid g-4">' +
+      '<div class="card"><div class="kpi-label">Lines recorded</div><div class="kpi-value num">' + played + '</div><div class="kpi-sub">' + checked + " already drawn &middot; cost about " + money(played * 2.5) + " (&pound;2.50 a line)</div></div>" +
+      '<div class="card"><div class="kpi-label">Prizes won</div><div class="kpi-value num">' + won + '</div><div class="kpi-sub">out of ' + checked + " drawn lines</div></div>" +
+      '<div class="card"><div class="kpi-label">Winnings (UK prize values)</div><div class="kpi-value num">' + money(total) + '</div><div class="kpi-sub">' + (unknown ? unknown + " prize(s) with amount not yet known" : "Official UK amounts per winner") + "</div></div>" +
+      '<div class="card"><div class="kpi-label">Next draw</div><div class="kpi-value">' + fmtDate(nd) + '</div><div class="kpi-sub">Tickets close 7:30pm UK</div></div></div>';
+    // add own numbers
+    var pick = { main: [], stars: [] };
+    h += '<div class="card" style="margin-top:16px"><div class="card-head"><h2>Add my own numbers</h2></div>' +
+      '<div class="controls"><label>Draw<select id="mDraw">' + dates.map(function (x) { return '<option value="' + x + '">' + fmtDate(x, true) + (x === nd ? " (next)" : "") + "</option>"; }).join("") +
+      (past.length ? '<optgroup label="Past draws">' + past.map(function (x) { return '<option value="' + x + '">' + fmtDate(x, true) + "</option>"; }).join("") + "</optgroup>" : "") + "</select></label></div>" +
+      '<p class="small muted">Tap 5 numbers and 2 Lucky Stars.</p><div class="picker" id="mMain">' + Array.from({ length: 50 }, function (_, i) { return '<button type="button" class="ball pick" data-n="' + (i + 1) + '">' + (i + 1) + "</button>"; }).join("") + "</div>" +
+      '<div class="picker" id="mStars" style="margin-top:10px">' + Array.from({ length: 12 }, function (_, i) { return '<button type="button" class="star pick" data-n="' + (i + 1) + '">' + (i + 1) + "</button>"; }).join("") + "</div>" +
+      '<div class="controls" style="margin-top:12px"><button class="btn" type="button" id="mAdd" disabled>Save these numbers</button><button class="btn secondary" type="button" id="mClear">Clear</button><span class="small muted" id="mMsg"></span></div></div>';
+    // list
+    h += '<div class="card" style="margin-top:16px"><div class="card-head"><h2>My lines</h2></div>';
+    if (!t.length) h += '<p class="muted">Nothing recorded yet. On the <a href="#dashboard">Dashboard</a>, tap <b>\u2606 I played this line</b> on the lines you bought, or add your own numbers above.</p>';
+    else {
+      var byDraw = {};
+      t.forEach(function (x, i) { (byDraw[x.draw] = byDraw[x.draw] || []).push(i); });
+      Object.keys(byDraw).sort().reverse().forEach(function (dd) {
+        var first = ticketResult(t[byDraw[dd][0]]);
+        h += '<h3 style="margin:14px 0 6px">' + fmtDate(dd, true) + (first ? ' <span class="small muted">&middot; result ' + balls(first.draw.main, first.draw.stars, { small: true }).replace('class="balls sm"', 'class="balls sm" style="display:inline-flex;vertical-align:middle"') + "</span>" : "") + "</h3>";
+        byDraw[dd].forEach(function (i) {
+          var x = t[i], r = ticketResult(x), tag;
+          if (r) tag = r.tier ? '<span class="tag" style="background:var(--good);color:#fff">Won! ' + r.hm.length + "+" + r.hs.length + " &middot; Tier " + r.tier + (r.gbp != null ? " &middot; " + money(r.gbp) : "") + "</span>" : '<span class="tag">' + r.hm.length + "+" + r.hs.length + " &middot; no prize</span>";
+          else tag = '<span class="tag">' + (dd < today || (dd === today && new Date().getUTCHours() >= 23) ? "Result not in yet" : "Awaiting draw") + "</span>";
+          h += '<div class="line-card" style="margin-bottom:8px"><div class="line-meta"><span class="small">' + esc(x.src || "") + "</span>" + tag + "</div>" +
+            balls(x.main, x.stars, r ? { result: true, hitMain: r.hm, hitStars: r.hs } : {}) +
+            '<div class="line-meta"><span class="tiny muted">Added ' + fmtDateTime(x.added) + '</span><button type="button" class="btn secondary" data-del="' + i + '" style="padding:4px 10px;min-height:0">Remove</button></div></div>';
+        });
+      });
+    }
+    h += "</div>";
+    h += '<div class="card" style="margin-top:16px"><div class="card-head"><h2>Keep a backup</h2></div><p class="small muted">Your lines are saved in this browser on this device only (nothing is sent anywhere). To move them to another phone or keep them safe, copy the backup code and paste it into "Restore" on the other device.</p>' +
+      '<div class="controls"><button class="btn secondary" type="button" id="mCopy">Copy backup code</button><button class="btn secondary" type="button" id="mRestore">Restore from a code</button><span class="small muted" id="mBMsg"></span></div></div>';
+    main.innerHTML = h;
+
+    function refreshPick() {
+      $all("#mMain .pick").forEach(function (b) { b.classList.toggle("on", pick.main.indexOf(+b.getAttribute("data-n")) >= 0); });
+      $all("#mStars .pick").forEach(function (b) { b.classList.toggle("on", pick.stars.indexOf(+b.getAttribute("data-n")) >= 0); });
+      $("#mAdd").disabled = !(pick.main.length === 5 && pick.stars.length === 2);
+      $("#mMsg").textContent = pick.main.length + "/5 numbers, " + pick.stars.length + "/2 stars";
+    }
+    function toggle(arr, n, max) { var i = arr.indexOf(n); if (i >= 0) arr.splice(i, 1); else if (arr.length < max) arr.push(n); }
+    $("#mMain").addEventListener("click", function (e) { var b = e.target.closest(".pick"); if (b) { toggle(pick.main, +b.getAttribute("data-n"), 5); refreshPick(); } });
+    $("#mStars").addEventListener("click", function (e) { var b = e.target.closest(".pick"); if (b) { toggle(pick.stars, +b.getAttribute("data-n"), 2); refreshPick(); } });
+    $("#mClear").addEventListener("click", function () { pick.main = []; pick.stars = []; refreshPick(); });
+    $("#mAdd").addEventListener("click", function () {
+      var m = pick.main.slice().sort(function (a, b) { return a - b; }), st = pick.stars.slice().sort(function (a, b) { return a - b; }), d = $("#mDraw").value;
+      if (findTicket(d, m, st) >= 0) { $("#mMsg").textContent = "Already saved for that draw."; return; }
+      var tt = myTickets(); tt.push({ draw: d, main: m, stars: st, src: "My own numbers", added: new Date().toISOString() });
+      if (saveTickets(tt)) render();
+    });
+    $all("[data-del]").forEach(function (b) { b.addEventListener("click", function () { if (!confirm("Remove this line?")) return; var tt = myTickets(); tt.splice(+b.getAttribute("data-del"), 1); saveTickets(tt); render(); }); });
+    $("#mCopy").addEventListener("click", function () {
+      var code = btoa(unescape(encodeURIComponent(JSON.stringify(myTickets()))));
+      (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).then(function () { $("#mBMsg").textContent = "Copied. Paste it into a note or message to keep it."; }, function () { prompt("Copy this backup code:", code); });
+    });
+    $("#mRestore").addEventListener("click", function () {
+      var code = prompt("Paste your backup code:"); if (!code) return;
+      try {
+        var inc = JSON.parse(decodeURIComponent(escape(atob(code.trim())))), tt = myTickets(), n = 0;
+        inc.forEach(function (x) { if (x && x.draw && x.main && x.main.length === 5 && x.stars && x.stars.length === 2 && findTicket(x.draw, x.main, x.stars) < 0) { tt.push(x); n++; } });
+        tt.sort(function (a, b) { return a.draw < b.draw ? -1 : 1; });
+        if (saveTickets(tt)) { alert(n + " line(s) restored."); render(); }
+      } catch (e) { alert("That code could not be read."); }
+    });
+    refreshPick();
+  };
+
   pages.method = function () {
     main.innerHTML = '<div class="page-head"><div><h1>Method &amp; limitations</h1></div></div><div class="card prose">' +
       "<h2>What this platform does</h2><p>It keeps a validated database of every EuroMillions draw since 13 February 2004, runs a battery of statistical tests on it, generates number selections with 13 independently implemented strategies, seals every recommendation before the draw, and scores it afterwards. Everything runs automatically on free infrastructure.</p>" +
@@ -730,7 +841,7 @@
     var r = route();
     $all(".nav a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-route") === r); if (a.getAttribute("data-route") === r) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     try { pages[r](); } catch (e) { console.error(e); main.innerHTML = '<div class="notice bad">This page could not be displayed: ' + esc(e.message) + "</div>"; }
-    document.title = ({ dashboard: "Dashboard", generator: "Generator", statistics: "Statistics", history: "History", strategies: "Strategies", automation: "Automation", method: "Method" }[r]) + " \u00b7 EuroStats";
+    document.title = ({ dashboard: "Dashboard", generator: "Generator", statistics: "Statistics", history: "History", strategies: "Strategies", automation: "Automation", method: "Method", mine: "My tickets" }[r]) + " \u00b7 EuroStats";
   }
   function toggleTheme() {
     var cur = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");

@@ -183,6 +183,10 @@ section.block { scroll-margin-top: 60px; margin-bottom: 26px; }
   .mobile-theme { display: inline-flex !important; }
 }
 .mobile-theme { display: none; }
+.picker { display: flex; flex-wrap: wrap; gap: 6px; }
+.picker .pick { border: 1px solid var(--border); cursor: pointer; font: inherit; font-weight: 700; width: 40px; height: 40px; opacity: .55; }
+.picker .pick.on { opacity: 1; box-shadow: 0 0 0 3px var(--accent); }
+.play-btn { align-self: flex-start; padding: 6px 12px; font-size: .85rem; }
 .lbl-short, .show-m { display: none; }
 .page-head .mobile-theme { padding: 6px 10px; min-height: 32px; font-size: .8rem; }
 @media (forced-colors: active) { .ball, .star { border: 1px solid CanvasText; } }
