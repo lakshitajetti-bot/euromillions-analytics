@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2026-12-18T07:45:40+00:00",
+ "updated_at": "2026-12-18T22:43:55+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -66320,6 +66320,147 @@
     "amount": 14266400.0,
     "currency": "GBP"
    }
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "main": [
+    34,
+    36,
+    42,
+    44,
+    48
+   ],
+   "stars": [
+    2,
+    6
+   ],
+   "era": "2016",
+   "star_max": 12,
+   "draw_number": 2008,
+   "jackpot": {
+    "amount": 29253338.0,
+    "currency": "EUR"
+   },
+   "jackpot_winners": 0,
+   "rollover": true,
+   "prizes": [
+    {
+     "tier": 1,
+     "match": "5+2",
+     "winners_all": 0,
+     "winners_uk": 0,
+     "uk_total_gbp": 0.0,
+     "uk_prize_each_gbp": null
+    },
+    {
+     "tier": 2,
+     "match": "5+1",
+     "winners_all": 2,
+     "winners_uk": 1,
+     "uk_total_gbp": 232440.9,
+     "uk_prize_each_gbp": 232440.9
+    },
+    {
+     "tier": 3,
+     "match": "5+0",
+     "winners_all": 8,
+     "winners_uk": 1,
+     "uk_total_gbp": 13581.3,
+     "uk_prize_each_gbp": 13581.3
+    },
+    {
+     "tier": 4,
+     "match": "4+2",
+     "winners_all": 33,
+     "winners_uk": 10,
+     "uk_total_gbp": 10255.0,
+     "uk_prize_each_gbp": 1025.5
+    },
+    {
+     "tier": 5,
+     "match": "4+1",
+     "winners_all": 563,
+     "winners_uk": 147,
+     "uk_total_gbp": 16272.9,
+     "uk_prize_each_gbp": 110.7
+    },
+    {
+     "tier": 6,
+     "match": "3+2",
+     "winners_all": 1453,
+     "winners_uk": 357,
+     "uk_total_gbp": 16172.1,
+     "uk_prize_each_gbp": 45.3
+    },
+    {
+     "tier": 7,
+     "match": "4+0",
+     "winners_all": 1423,
+     "winners_uk": 340,
+     "uk_total_gbp": 11050.0,
+     "uk_prize_each_gbp": 32.5
+    },
+    {
+     "tier": 8,
+     "match": "2+2",
+     "winners_all": 22534,
+     "winners_uk": 5578,
+     "uk_total_gbp": 56895.6,
+     "uk_prize_each_gbp": 10.2
+    },
+    {
+     "tier": 9,
+     "match": "3+1",
+     "winners_all": 26422,
+     "winners_uk": 7202,
+     "uk_total_gbp": 69859.4,
+     "uk_prize_each_gbp": 9.7
+    },
+    {
+     "tier": 10,
+     "match": "3+0",
+     "winners_all": 56816,
+     "winners_uk": 15649,
+     "uk_total_gbp": 131451.6,
+     "uk_prize_each_gbp": 8.4
+    },
+    {
+     "tier": 11,
+     "match": "1+2",
+     "winners_all": 120858,
+     "winners_uk": 31381,
+     "uk_total_gbp": 150628.8,
+     "uk_prize_each_gbp": 4.8
+    },
+    {
+     "tier": 12,
+     "match": "2+1",
+     "winners_all": 414507,
+     "winners_uk": 109803,
+     "uk_total_gbp": 483133.2,
+     "uk_prize_each_gbp": 4.4
+    },
+    {
+     "tier": 13,
+     "match": "2+0",
+     "winners_all": 859968,
+     "winners_uk": 238832,
+     "uk_total_gbp": 812028.8,
+     "uk_prize_each_gbp": 3.4
+    }
+   ],
+   "uk_millionaire_maker": "HLXS96507",
+   "sources": [
+    "national-lottery",
+    "euro-millions.com"
+   ],
+   "flags": [],
+   "jackpot_gbp": {
+    "amount": 24467492.0,
+    "currency": "GBP"
+   },
+   "detail_source": "euro-millions.com"
   }
  ],
  "quarantine": [],
@@ -66745,6 +66886,42 @@
    "quarantined": 0,
    "corrected": 0,
    "ignored_by_corrections": 5
+  },
+  {
+   "source": "national-lottery",
+   "at": "2026-12-18T22:43:53+00:00",
+   "received": 1,
+   "added": 1,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2026-12-18T22:43:53+00:00",
+   "received": 2001,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
+  },
+  {
+   "source": "euro-millions.com",
+   "at": "2026-12-18T22:43:55+00:00",
+   "received": 101,
+   "added": 0,
+   "confirmed": 1,
+   "enriched": 1,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
   }
  ],
  "complete_vs_official_sequence": true

@@ -1,8 +1,532 @@
 {
  "schema": 1,
- "draws": {},
+ "draws": {
+  "2026-12-18": {
+   "batch_hash": "ecb87b868822953ab0d8be1881c4078271673e744724e2e6c6ad043ba8d1cc6f",
+   "evaluated_at": "2026-12-18T22:43:55+00:00",
+   "result": {
+    "main": [
+     34,
+     36,
+     42,
+     44,
+     48
+    ],
+    "stars": [
+     2,
+     6
+    ],
+    "sources": [
+     "national-lottery",
+     "euro-millions.com"
+    ]
+   },
+   "lines": {
+    "L01": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      44
+     ],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L02": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      44
+     ],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L03": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      44
+     ],
+     "matched_stars": []
+    },
+    "L04": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L05": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L06": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L07": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      34
+     ],
+     "matched_stars": []
+    },
+    "L08": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L09": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L10": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      42
+     ],
+     "matched_stars": []
+    },
+    "L11": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      36
+     ],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L12": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      42
+     ],
+     "matched_stars": []
+    },
+    "L13": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      36
+     ],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L14": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L15": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L16": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L17": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L18": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L19": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      34
+     ],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L20": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L21": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L22": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      42
+     ],
+     "matched_stars": []
+    },
+    "L23": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L24": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      36
+     ],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L25": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L26": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L27": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      48
+     ],
+     "matched_stars": []
+    },
+    "L28": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L29": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      48
+     ],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L30": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      44
+     ],
+     "matched_stars": []
+    },
+    "L31": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L32": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      36
+     ],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L33": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      42
+     ],
+     "matched_stars": [
+      6
+     ]
+    },
+    "L34": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L35": {
+     "main_matches": 1,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [
+      36
+     ],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L36": {
+     "main_matches": 1,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [
+      44
+     ],
+     "matched_stars": []
+    },
+    "L37": {
+     "main_matches": 0,
+     "star_matches": 1,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": [
+      2
+     ]
+    },
+    "L38": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    },
+    "L39": {
+     "main_matches": 0,
+     "star_matches": 0,
+     "tier": null,
+     "matched_main": [],
+     "matched_stars": []
+    }
+   }
+  }
+ },
  "summary": {
-  "draws_evaluated": 0,
-  "by_strategy": {}
+  "draws_evaluated": 1,
+  "by_strategy": {
+   "frequency": {
+    "lines": 3,
+    "main_matches": 3,
+    "star_matches": 2,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 1.0
+   },
+   "_all": {
+    "lines": 39,
+    "main_matches": 18,
+    "star_matches": 20,
+    "prizes": 0,
+    "expected_prizes": 3.006,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.4615
+   },
+   "_shortlist": {
+    "lines": 5,
+    "main_matches": 3,
+    "star_matches": 5,
+    "prizes": 0,
+    "expected_prizes": 0.385,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.6
+   },
+   "overdue": {
+    "lines": 3,
+    "main_matches": 0,
+    "star_matches": 0,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "0+0",
+    "tiers": {},
+    "mean_main_matches": 0.0
+   },
+   "odd_even": {
+    "lines": 3,
+    "main_matches": 1,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+0",
+    "tiers": {},
+    "mean_main_matches": 0.3333
+   },
+   "low_high": {
+    "lines": 3,
+    "main_matches": 3,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 1.0
+   },
+   "profile": {
+    "lines": 3,
+    "main_matches": 1,
+    "star_matches": 3,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.3333
+   },
+   "pairs": {
+    "lines": 3,
+    "main_matches": 0,
+    "star_matches": 2,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "0+1",
+    "tiers": {},
+    "mean_main_matches": 0.0
+   },
+   "recency": {
+    "lines": 3,
+    "main_matches": 1,
+    "star_matches": 2,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.3333
+   },
+   "monte_carlo": {
+    "lines": 3,
+    "main_matches": 2,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.6667
+   },
+   "momentum": {
+    "lines": 3,
+    "main_matches": 1,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+0",
+    "tiers": {},
+    "mean_main_matches": 0.3333
+   },
+   "ensemble": {
+    "lines": 3,
+    "main_matches": 2,
+    "star_matches": 2,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.6667
+   },
+   "anti_popular": {
+    "lines": 3,
+    "main_matches": 2,
+    "star_matches": 3,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.6667
+   },
+   "coverage": {
+    "lines": 3,
+    "main_matches": 2,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "1+1",
+    "tiers": {},
+    "mean_main_matches": 0.6667
+   },
+   "random": {
+    "lines": 3,
+    "main_matches": 0,
+    "star_matches": 1,
+    "prizes": 0,
+    "expected_prizes": 0.231,
+    "best": "0+1",
+    "tiers": {},
+    "mean_main_matches": 0.0
+   }
+  }
  }
 }
