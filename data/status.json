@@ -135,14 +135,30 @@
    ],
    "errors": [],
    "ok": true
+  },
+  {
+   "at": "2026-12-21T09:51:20+00:00",
+   "at_uk": "2026-12-21T09:51:20+00:00",
+   "mode": "auto",
+   "event": "schedule",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2001, added 0, confirmed 0, conflicts 0",
+    "euro-millions.com: received 101, added 0, confirmed 0, conflicts 0",
+    "evaluate: 1 draws evaluated",
+    "generate: sealed 44 lines for 2026-12-22 (hash 200affea665d)",
+    "evaluate: 1 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
   }
  ],
  "sources": {
   "national-lottery": {
-   "last_ok": "2026-12-21T08:45:18+00:00",
+   "last_ok": "2026-12-21T09:51:21+00:00",
    "last_result": {
     "source": "national-lottery",
-    "at": "2026-12-21T08:45:18+00:00",
+    "at": "2026-12-21T09:51:21+00:00",
     "received": 1,
     "added": 0,
     "confirmed": 0,
@@ -155,16 +171,16 @@
    "raw": {
     "file": "data/raw/national_lottery.xml",
     "sha256": "cffe3eca240bd283f984ea0952f16d795c9af11a090882a805f503464374a36f",
-    "fetched_at": "2026-12-21T08:45:18+00:00",
+    "fetched_at": "2026-12-21T09:51:21+00:00",
     "bytes": 3506
    },
    "last_error": null
   },
   "win2day": {
-   "last_ok": "2026-12-21T08:45:19+00:00",
+   "last_ok": "2026-12-21T09:51:21+00:00",
    "last_result": {
     "source": "win2day",
-    "at": "2026-12-21T08:45:19+00:00",
+    "at": "2026-12-21T09:51:21+00:00",
     "received": 2001,
     "added": 0,
     "confirmed": 0,
@@ -177,16 +193,16 @@
    "raw": {
     "file": "data/raw/archive_results.csv",
     "sha256": "5949494bfdd1331271f1f8ec246874230c8c053aa21b84c4ed9f4030c30b34d4",
-    "fetched_at": "2026-12-21T08:45:19+00:00",
+    "fetched_at": "2026-12-21T09:51:21+00:00",
     "bytes": 61053
    },
    "last_error": null
   },
   "euro-millions.com": {
-   "last_ok": "2026-12-21T08:45:20+00:00",
+   "last_ok": "2026-12-21T09:51:23+00:00",
    "last_result": {
     "source": "euro-millions.com",
-    "at": "2026-12-21T08:45:20+00:00",
+    "at": "2026-12-21T09:51:23+00:00",
     "received": 101,
     "added": 0,
     "confirmed": 0,
@@ -201,7 +217,7 @@
      2026
     ],
     "errors": [],
-    "fetched_at": "2026-12-21T08:45:20+00:00"
+    "fetched_at": "2026-12-21T09:51:23+00:00"
    },
    "last_error": null
   }
@@ -223,26 +239,26 @@
   "confirmed_by_multiple_sources": 1997,
   "suspect": []
  },
- "last_data_import": "2026-12-21T08:45:20+00:00",
- "last_results_check": "2026-12-21T08:45:20+00:00",
+ "last_data_import": "2026-12-21T09:51:23+00:00",
+ "last_results_check": "2026-12-21T09:51:23+00:00",
  "last_analysis": "2026-12-18T22:44:07+00:00",
  "last_analysis_draw": "2026-12-18",
  "last_generation": {
-  "at": "2026-12-17T21:47:43+00:00",
-  "draw_date": "2026-12-18",
-  "trigger": "manual",
-  "lines": 39
+  "at": "2026-12-21T09:51:23+00:00",
+  "draw_date": "2026-12-22",
+  "trigger": "scheduled",
+  "lines": 44
  },
  "next_draw": "2026-12-22",
- "next_generation_uk": "2026-12-21T09:00:00+00:00",
+ "next_generation_uk": "2026-12-24T09:00:00+00:00",
  "ledger": {
   "ok": true,
-  "batches": 1,
+  "batches": 2,
   "problems": [],
-  "head": "ecb87b868822953ab0d8be1881c4078271673e744724e2e6c6ad043ba8d1cc6f"
+  "head": "200affea665d22c529341a52acea5436e0856ab0a0af72d51017571d93d01615"
  },
- "last_run": "2026-12-21T08:45:18+00:00",
- "last_success": "2026-12-21T08:45:18+00:00",
+ "last_run": "2026-12-21T09:51:20+00:00",
+ "last_success": "2026-12-21T09:51:20+00:00",
  "automation_status": "healthy",
  "open_errors": []
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2026-12-21T08:45:20+00:00",
+ "updated_at": "2026-12-21T09:51:23+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -67034,6 +67034,42 @@
   {
    "source": "euro-millions.com",
    "at": "2026-12-21T08:45:20+00:00",
+   "received": 101,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "national-lottery",
+   "at": "2026-12-21T09:51:21+00:00",
+   "received": 1,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2026-12-21T09:51:21+00:00",
+   "received": 2001,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
+  },
+  {
+   "source": "euro-millions.com",
+   "at": "2026-12-21T09:51:23+00:00",
    "received": 101,
    "added": 0,
    "confirmed": 0,
