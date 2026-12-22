@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2026-12-22T07:46:53+00:00",
+ "updated_at": "2026-12-22T22:47:27+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -66461,6 +66461,147 @@
     "currency": "GBP"
    },
    "detail_source": "euro-millions.com"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "main": [
+    3,
+    14,
+    18,
+    19,
+    36
+   ],
+   "stars": [
+    4,
+    6
+   ],
+   "era": "2016",
+   "star_max": 12,
+   "draw_number": 2009,
+   "jackpot": {
+    "amount": 39410732.0,
+    "currency": "EUR"
+   },
+   "jackpot_winners": 0,
+   "rollover": true,
+   "prizes": [
+    {
+     "tier": 1,
+     "match": "5+2",
+     "winners_all": 0,
+     "winners_uk": 0,
+     "uk_total_gbp": 0.0,
+     "uk_prize_each_gbp": null
+    },
+    {
+     "tier": 2,
+     "match": "5+1",
+     "winners_all": 0,
+     "winners_uk": 0,
+     "uk_total_gbp": 0.0,
+     "uk_prize_each_gbp": null
+    },
+    {
+     "tier": 3,
+     "match": "5+0",
+     "winners_all": 4,
+     "winners_uk": 2,
+     "uk_total_gbp": 238308.0,
+     "uk_prize_each_gbp": 119154.0
+    },
+    {
+     "tier": 4,
+     "match": "4+2",
+     "winners_all": 36,
+     "winners_uk": 6,
+     "uk_total_gbp": 4687.2,
+     "uk_prize_each_gbp": 781.2
+    },
+    {
+     "tier": 5,
+     "match": "4+1",
+     "winners_all": 550,
+     "winners_uk": 144,
+     "uk_total_gbp": 13550.4,
+     "uk_prize_each_gbp": 94.1
+    },
+    {
+     "tier": 6,
+     "match": "3+2",
+     "winners_all": 1505,
+     "winners_uk": 412,
+     "uk_total_gbp": 14955.6,
+     "uk_prize_each_gbp": 36.3
+    },
+    {
+     "tier": 7,
+     "match": "4+0",
+     "winners_all": 1163,
+     "winners_uk": 356,
+     "uk_total_gbp": 11748.0,
+     "uk_prize_each_gbp": 33.0
+    },
+    {
+     "tier": 8,
+     "match": "2+2",
+     "winners_all": 21032,
+     "winners_uk": 5613,
+     "uk_total_gbp": 51078.3,
+     "uk_prize_each_gbp": 9.1
+    },
+    {
+     "tier": 9,
+     "match": "3+1",
+     "winners_all": 27205,
+     "winners_uk": 7752,
+     "uk_total_gbp": 60465.6,
+     "uk_prize_each_gbp": 7.8
+    },
+    {
+     "tier": 10,
+     "match": "3+0",
+     "winners_all": 59761,
+     "winners_uk": 16937,
+     "uk_total_gbp": 111784.2,
+     "uk_prize_each_gbp": 6.6
+    },
+    {
+     "tier": 11,
+     "match": "1+2",
+     "winners_all": 111690,
+     "winners_uk": 29299,
+     "uk_total_gbp": 125985.7,
+     "uk_prize_each_gbp": 4.3
+    },
+    {
+     "tier": 12,
+     "match": "2+1",
+     "winners_all": 398739,
+     "winners_uk": 113148,
+     "uk_total_gbp": 429962.4,
+     "uk_prize_each_gbp": 3.8
+    },
+    {
+     "tier": 13,
+     "match": "2+0",
+     "winners_all": 881510,
+     "winners_uk": 244876,
+     "uk_total_gbp": 661165.2,
+     "uk_prize_each_gbp": 2.7
+    }
+   ],
+   "uk_millionaire_maker": "HMZD07860",
+   "sources": [
+    "national-lottery",
+    "euro-millions.com"
+   ],
+   "flags": [],
+   "jackpot_gbp": {
+    "amount": 33002546.0,
+    "currency": "GBP"
+   },
+   "detail_source": "euro-millions.com"
   }
  ],
  "quarantine": [],
@@ -67182,6 +67323,42 @@
    "added": 0,
    "confirmed": 0,
    "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "national-lottery",
+   "at": "2026-12-22T22:47:25+00:00",
+   "received": 1,
+   "added": 1,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2026-12-22T22:47:25+00:00",
+   "received": 2001,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
+  },
+  {
+   "source": "euro-millions.com",
+   "at": "2026-12-22T22:47:27+00:00",
+   "received": 102,
+   "added": 0,
+   "confirmed": 1,
+   "enriched": 1,
    "conflicts": 0,
    "quarantined": 0,
    "corrected": 0,
