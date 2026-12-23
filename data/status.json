@@ -227,14 +227,28 @@
    ],
    "errors": [],
    "ok": true
+  },
+  {
+   "at": "2026-12-23T07:29:41+00:00",
+   "at_uk": "2026-12-23T07:29:41+00:00",
+   "mode": "auto",
+   "event": "schedule",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2003, added 0, confirmed 2, conflicts 0",
+    "euro-millions.com: received 102, added 0, confirmed 0, conflicts 0",
+    "evaluate: 2 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
   }
  ],
  "sources": {
   "national-lottery": {
-   "last_ok": "2026-12-23T00:18:54+00:00",
+   "last_ok": "2026-12-23T07:29:41+00:00",
    "last_result": {
     "source": "national-lottery",
-    "at": "2026-12-23T00:18:54+00:00",
+    "at": "2026-12-23T07:29:41+00:00",
     "received": 1,
     "added": 0,
     "confirmed": 0,
@@ -247,19 +261,19 @@
    "raw": {
     "file": "data/raw/national_lottery.xml",
     "sha256": "7603cfc794b09c30f2fdf7ec5dfa34873d7fb86d44b450730e4f1cc9b5edec75",
-    "fetched_at": "2026-12-23T00:18:54+00:00",
+    "fetched_at": "2026-12-23T07:29:41+00:00",
     "bytes": 3498
    },
    "last_error": null
   },
   "win2day": {
-   "last_ok": "2026-12-23T00:18:54+00:00",
+   "last_ok": "2026-12-23T07:29:42+00:00",
    "last_result": {
     "source": "win2day",
-    "at": "2026-12-23T00:18:54+00:00",
-    "received": 2001,
+    "at": "2026-12-23T07:29:42+00:00",
+    "received": 2003,
     "added": 0,
-    "confirmed": 0,
+    "confirmed": 2,
     "enriched": 0,
     "conflicts": 0,
     "quarantined": 0,
@@ -268,17 +282,17 @@
    },
    "raw": {
     "file": "data/raw/archive_results.csv",
-    "sha256": "5949494bfdd1331271f1f8ec246874230c8c053aa21b84c4ed9f4030c30b34d4",
-    "fetched_at": "2026-12-23T00:18:54+00:00",
-    "bytes": 61053
+    "sha256": "bc1faade3eaaeba54f44141e58a93498c4908f03059e4e483c98f91513c5bcf1",
+    "fetched_at": "2026-12-23T07:29:42+00:00",
+    "bytes": 61114
    },
    "last_error": null
   },
   "euro-millions.com": {
-   "last_ok": "2026-12-23T00:18:55+00:00",
+   "last_ok": "2026-12-23T07:29:43+00:00",
    "last_result": {
     "source": "euro-millions.com",
-    "at": "2026-12-23T00:18:55+00:00",
+    "at": "2026-12-23T07:29:43+00:00",
     "received": 102,
     "added": 0,
     "confirmed": 0,
@@ -293,7 +307,7 @@
      2026
     ],
     "errors": [],
-    "fetched_at": "2026-12-23T00:18:55+00:00"
+    "fetched_at": "2026-12-23T07:29:43+00:00"
    },
    "last_error": null
   }
@@ -315,8 +329,8 @@
   "confirmed_by_multiple_sources": 1998,
   "suspect": []
  },
- "last_data_import": "2026-12-23T00:18:56+00:00",
- "last_results_check": "2026-12-23T00:18:56+00:00",
+ "last_data_import": "2026-12-23T07:29:44+00:00",
+ "last_results_check": "2026-12-23T07:29:44+00:00",
  "last_analysis": "2026-12-22T22:47:39+00:00",
  "last_analysis_draw": "2026-12-22",
  "last_generation": {
@@ -333,8 +347,8 @@
   "problems": [],
   "head": "200affea665d22c529341a52acea5436e0856ab0a0af72d51017571d93d01615"
  },
- "last_run": "2026-12-23T00:18:53+00:00",
- "last_success": "2026-12-23T00:18:53+00:00",
+ "last_run": "2026-12-23T07:29:41+00:00",
+ "last_success": "2026-12-23T07:29:41+00:00",
  "automation_status": "healthy",
  "open_errors": []
 }
