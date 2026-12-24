@@ -255,14 +255,28 @@
    ],
    "errors": [],
    "ok": true
+  },
+  {
+   "at": "2026-12-24T08:43:18+00:00",
+   "at_uk": "2026-12-24T08:43:18+00:00",
+   "mode": "auto",
+   "event": "schedule",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2003, added 0, confirmed 0, conflicts 0",
+    "euro-millions.com: FAILED (euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>)",
+    "evaluate: 2 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
   }
  ],
  "sources": {
   "national-lottery": {
-   "last_ok": "2026-12-23T12:52:20+00:00",
+   "last_ok": "2026-12-24T08:43:19+00:00",
    "last_result": {
     "source": "national-lottery",
-    "at": "2026-12-23T12:52:20+00:00",
+    "at": "2026-12-24T08:43:19+00:00",
     "received": 1,
     "added": 0,
     "confirmed": 0,
@@ -275,16 +289,16 @@
    "raw": {
     "file": "data/raw/national_lottery.xml",
     "sha256": "7603cfc794b09c30f2fdf7ec5dfa34873d7fb86d44b450730e4f1cc9b5edec75",
-    "fetched_at": "2026-12-23T12:52:20+00:00",
+    "fetched_at": "2026-12-24T08:43:19+00:00",
     "bytes": 3498
    },
    "last_error": null
   },
   "win2day": {
-   "last_ok": "2026-12-23T12:52:20+00:00",
+   "last_ok": "2026-12-24T08:43:19+00:00",
    "last_result": {
     "source": "win2day",
-    "at": "2026-12-23T12:52:20+00:00",
+    "at": "2026-12-24T08:43:19+00:00",
     "received": 2003,
     "added": 0,
     "confirmed": 0,
@@ -297,7 +311,7 @@
    "raw": {
     "file": "data/raw/archive_results.csv",
     "sha256": "bc1faade3eaaeba54f44141e58a93498c4908f03059e4e483c98f91513c5bcf1",
-    "fetched_at": "2026-12-23T12:52:20+00:00",
+    "fetched_at": "2026-12-24T08:43:19+00:00",
     "bytes": 61114
    },
    "last_error": null
@@ -323,7 +337,7 @@
     "errors": [],
     "fetched_at": "2026-12-23T07:29:43+00:00"
    },
-   "last_error": "2026-12-23T12:53:26+00:00 euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>"
+   "last_error": "2026-12-24T08:44:25+00:00 euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>"
   }
  },
  "alerts": [],
@@ -343,8 +357,8 @@
   "confirmed_by_multiple_sources": 1998,
   "suspect": []
  },
- "last_data_import": "2026-12-23T12:53:26+00:00",
- "last_results_check": "2026-12-23T12:53:26+00:00",
+ "last_data_import": "2026-12-24T08:44:25+00:00",
+ "last_results_check": "2026-12-24T08:44:25+00:00",
  "last_analysis": "2026-12-22T22:47:39+00:00",
  "last_analysis_draw": "2026-12-22",
  "last_generation": {
@@ -361,8 +375,8 @@
   "problems": [],
   "head": "200affea665d22c529341a52acea5436e0856ab0a0af72d51017571d93d01615"
  },
- "last_run": "2026-12-23T12:52:19+00:00",
- "last_success": "2026-12-23T12:52:19+00:00",
+ "last_run": "2026-12-24T08:43:18+00:00",
+ "last_success": "2026-12-24T08:43:18+00:00",
  "automation_status": "healthy",
  "open_errors": []
 }
