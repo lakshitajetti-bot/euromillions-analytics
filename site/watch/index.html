@@ -35,9 +35,12 @@ function make(i){const e=document.createElement('div');e.className='s';const o={
  if(i>=0&&i<count){const f=document.createElement('iframe');f.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';f.src=T0+'/player/v1/'+id(i)+'?autoplay=1&muted=1&loop=1&rel=0&description=1&music_info=1&native_context_menu=0';e.append(f);o.f=f}
  $('stage').prepend(e);return o}
 const pill=v=>{quiet=v;$('pill').hidden=!v||!live};
-function sound(o){if(!live||!o||!o.ready)return;o.held=false;o.t=Date.now();pill(false);say(o,'unMute');say(o,'play');
- setTimeout(()=>{if(o===S[1]&&live&&!o.held&&(o.muted||o.state===2))fallback(o)},1500)}
-function fallback(o){say(o,'mute');say(o,'play');pill(true)}
+function sound(o){if(!live||!o||!o.ready)return;o.held=false;o.want=true;const t=o.t=Date.now();pill(false);say(o,'unMute');say(o,'play');
+ const mine=()=>o===S[1]&&live&&!o.held&&o.t===t;
+ // a player that has only just started can mute itself again, so ask more than once
+ for(const w of[350,900,1500])setTimeout(()=>{if(mine()&&o.want&&o.muted)say(o,'unMute')},w);
+ setTimeout(()=>{if(mine()&&(o.muted||o.state===2))fallback(o)},2300)}
+function fallback(o){o.want=false;say(o,'mute');say(o,'play');pill(true)}
 function info(){$('info').textContent='#'+(L.a+S[1].i).toLocaleString('en-GB')+' of '+L.n.toLocaleString('en-GB')}
 function draw(){S.forEach((o,k)=>o.e.style.transform='translateY('+(k-1)*100+'%)')}
 function swap(k,i){S[k].e.remove();S[k]=make(i);draw()}
@@ -55,7 +58,7 @@ addEventListener('message',v=>{if(v.origin!==T0)return;let d=v.data;if(typeof d=
  const k=S.findIndex(x=>x.f&&x.f.contentWindow===v.source);if(k<0)return;const o=S[k];
  if(d.type==='onPlayerReady'){o.ready=true;if(k===1)sound(o)}
  else if(d.type==='onMute')o.muted=!!d.value;
- else if(d.type==='onStateChange'){o.state=d.value;o.ready=true;if(d.value===1&&k===0)say(o,'pause')}
+ else if(d.type==='onStateChange'){o.state=d.value;if(!o.ready){o.ready=true;if(k===1)sound(o)}else if(d.value===1&&k===1&&live&&o.want&&o.muted)say(o,'unMute');if(d.value===1&&k===0)say(o,'pause')}
  else if(d.type==='onPlayerError'&&d.value){const c=d.value.errorCode;if(c<2000)dead(k);else if(c===3002&&k===1&&live)fallback(o)}});
 let y0=null,dy=0;const T=$('touch');
 T.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;T.setPointerCapture(e.pointerId);S.forEach(o=>o.e.style.transition='none')});
