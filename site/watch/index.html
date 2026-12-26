@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Watch feed</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="My feed">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#fff;font:600 16px/1.4 system-ui,sans-serif;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}
+#stage{position:fixed;inset:0 0 calc(52px + env(safe-area-inset-bottom)) 0;overflow:hidden}
+.s{position:absolute;inset:0;transition:transform .25s ease-out;background:#000}.s iframe{width:100%;height:100%;border:0}
+#touch{position:absolute;inset:0;z-index:5}
+#bar{position:fixed;left:0;right:0;bottom:0;height:calc(52px + env(safe-area-inset-bottom));padding:4px 12px env(safe-area-inset-bottom);display:flex;gap:8px;align-items:center;background:#111}
+#bar span{flex:1}button{font:inherit;color:#fff;background:#333;border:0;border-radius:10px;min-height:44px;padding:0 14px}
+#start{position:fixed;inset:0;z-index:9;display:grid;place-content:center;gap:16px;padding:24px;text-align:center;background:#c80a48}#start button{font-size:28px;font-weight:800;background:#fff;color:#33071c;padding:20px 40px;border-radius:20px}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="stage"><div id="touch"></div></div>
+<div id="bar"><span id="info"></span><button id="prev">Back</button><button id="next">Next</button></div>
+<div id="start"><div id="msg">Swipe up for the next video, tap to pause.</div><button id="go">Start watching</button></div>
+<script>{
+const $=i=>document.getElementById(i),W=11,get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+// link format: #<tab>.<first number>.<total>.<ids, 11 base-64url characters each>
+const A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const dec=s=>{let n=0n;for(const c of s){const v=A.indexOf(c);if(v<0)return null;n=n*64n+BigInt(v)}return String(n)};
+let L=null;const m=/^#([fr])\.(\d+)\.(\d+)\.([\w-]+)$/.exec(location.hash);
+if(m&&m[4].length%W===0){L={t:m[1],a:+m[2],n:+m[3],s:m[4]};put('feed-list',L)}else L=get('feed-list');
+const count=L?L.s.length/W:0,key=L?'feed-at-'+L.t:'';let at=0;
+if(L){const g=get(key);if(Number.isInteger(g)&&g>=L.a&&g<L.a+count)at=g-L.a}
+const id=i=>dec(L.s.slice(i*W,i*W+W));
+let on=true,dir=1,live=false;const S=[];
+const say=(f,t)=>f.contentWindow&&f.contentWindow.postMessage({type:t,value:undefined,'x-tiktok-player':true},'https://www.tiktok.com');
+function make(i,y){const e=document.createElement('div');e.className='s';e.style.transform='translateY('+y+'%)';const o={i,e,f:null,ready:false,bad:false};
+ if(i>=0&&i<count){const f=document.createElement('iframe');f.allow='autoplay; fullscreen; encrypted-media';f.src='https://www.tiktok.com/player/v1/'+id(i)+'?description=1&music_info=1&rel=0&loop=1&playsinline=1&native_context_menu=0';e.append(f);o.f=f}
+ $('stage').prepend(e);return o}
+function play(o){if(!live||!o||!o.f||o.bad)return;on=true;say(o.f,'unMute');say(o.f,'play')}
+function info(){$('info').textContent='#'+(L.a+at).toLocaleString('en-GB')+' of '+L.n.toLocaleString('en-GB')}
+function draw(){S.forEach((o,k)=>o.e.style.transform='translateY('+(k-1)*100+'%)')}
+function end(t){live=false;S.forEach(o=>o.f&&say(o.f,'pause'));$('msg').textContent=t;$('go').textContent='Watch again from here';$('start').hidden=false}
+function step(d){const n=at+d;if(n<0)return draw();if(n>=count){draw();return end(L.a+count-1>=L.n?'You reached your newest one.':'That is the end of this batch. Open your page in Claude and tap the big button for the next lot.')}
+ dir=d;const o=S[1];if(o.f)say(o.f,'pause');at=n;put(key,L.a+at);
+ if(d>0){S.shift().e.remove();S.push(make(at+1,100))}else{S.pop().e.remove();S.unshift(make(at-1,-100))}
+ draw();info();if(S[1].bad)step(d);else play(S[1])}
+addEventListener('message',v=>{if(v.origin!=='https://www.tiktok.com')return;let d=v.data;if(typeof d==='string'){try{d=JSON.parse(d)}catch{return}}if(!d||!d['x-tiktok-player'])return;
+ const o=S.find(x=>x.f&&x.f.contentWindow===v.source);if(!o)return;
+ if(d.type==='onPlayerReady'){o.ready=true;if(o===S[1])play(o)}
+ if(d.type==='onPlayerError'&&d.value&&(d.value.errorCode<3000)){o.bad=true;if(o===S[1]&&live)step(dir)}
+ if(d.type==='onStateChange'&&o===S[1])on=d.value===1||d.value===3});
+let y0=null,dy=0;const T=$('touch');
+T.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;T.setPointerCapture(e.pointerId);S.forEach(o=>o.e.style.transition='none')});
+T.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;S.forEach((o,k)=>o.e.style.transform='translateY(calc('+(k-1)*100+'% + '+dy+'px))')});
+const up=()=>{if(y0===null)return;y0=null;S.forEach(o=>o.e.style.transition='');if(Math.abs(dy)<10){draw();const o=S[1];if(on){if(o.f)say(o.f,'pause');on=false}else play(o)}else if(dy<-50)step(1);else if(dy>50)step(-1);else draw()};
+T.addEventListener('pointerup',up);T.addEventListener('pointercancel',()=>{dy=20;up()});
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+addEventListener('keydown',e=>{if(e.key==='ArrowDown')step(1);if(e.key==='ArrowUp')step(-1)});
+$('go').onclick=()=>{live=true;$('start').hidden=true;if(S[1].bad)step(1);else play(S[1])};
+if(L){[-1,0,1].forEach(k=>S.push(make(at+k,k*100)));info()}else{$('msg').textContent='Open this from your page in Claude first.';$('go').hidden=true;$('bar').hidden=true}
+addEventListener('hashchange',()=>location.reload());
+}</script></body></html>
