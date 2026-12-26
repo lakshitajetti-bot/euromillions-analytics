@@ -417,14 +417,28 @@
    ],
    "errors": [],
    "ok": true
+  },
+  {
+   "at": "2026-12-26T09:22:21+00:00",
+   "at_uk": "2026-12-26T09:22:21+00:00",
+   "mode": "auto",
+   "event": "workflow_dispatch",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2004, added 0, confirmed 0, conflicts 0",
+    "euro-millions.com: received 103, added 0, confirmed 0, conflicts 0",
+    "evaluate: 3 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
   }
  ],
  "sources": {
   "national-lottery": {
-   "last_ok": "2026-12-26T09:20:11+00:00",
+   "last_ok": "2026-12-26T09:22:22+00:00",
    "last_result": {
     "source": "national-lottery",
-    "at": "2026-12-26T09:20:11+00:00",
+    "at": "2026-12-26T09:22:22+00:00",
     "received": 1,
     "added": 0,
     "confirmed": 0,
@@ -437,16 +451,16 @@
    "raw": {
     "file": "data/raw/national_lottery.xml",
     "sha256": "ada8ce4bdab785ccd86849c815fe7659f011a576617ac2c24a61572b553d75f5",
-    "fetched_at": "2026-12-26T09:20:11+00:00",
+    "fetched_at": "2026-12-26T09:22:22+00:00",
     "bytes": 3850
    },
    "last_error": null
   },
   "win2day": {
-   "last_ok": "2026-12-26T09:20:12+00:00",
+   "last_ok": "2026-12-26T09:22:22+00:00",
    "last_result": {
     "source": "win2day",
-    "at": "2026-12-26T09:20:12+00:00",
+    "at": "2026-12-26T09:22:22+00:00",
     "received": 2004,
     "added": 0,
     "confirmed": 0,
@@ -459,16 +473,16 @@
    "raw": {
     "file": "data/raw/archive_results.csv",
     "sha256": "b912abd4879fce21fc4305a951ba305304579e4427b8c6b36021a6cf3eac2e20",
-    "fetched_at": "2026-12-26T09:20:12+00:00",
+    "fetched_at": "2026-12-26T09:22:22+00:00",
     "bytes": 61144
    },
    "last_error": null
   },
   "euro-millions.com": {
-   "last_ok": "2026-12-26T09:18:18+00:00",
+   "last_ok": "2026-12-26T09:22:24+00:00",
    "last_result": {
     "source": "euro-millions.com",
-    "at": "2026-12-26T09:18:18+00:00",
+    "at": "2026-12-26T09:22:24+00:00",
     "received": 103,
     "added": 0,
     "confirmed": 0,
@@ -483,9 +497,9 @@
      2026
     ],
     "errors": [],
-    "fetched_at": "2026-12-26T09:18:18+00:00"
+    "fetched_at": "2026-12-26T09:22:24+00:00"
    },
-   "last_error": "2026-12-26T09:21:18+00:00 euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>"
+   "last_error": null
   }
  },
  "alerts": [],
@@ -505,8 +519,8 @@
   "confirmed_by_multiple_sources": 1999,
   "suspect": []
  },
- "last_data_import": "2026-12-26T09:21:18+00:00",
- "last_results_check": "2026-12-26T09:21:18+00:00",
+ "last_data_import": "2026-12-26T09:22:24+00:00",
+ "last_results_check": "2026-12-26T09:22:24+00:00",
  "last_analysis": "2026-12-25T22:47:14+00:00",
  "last_analysis_draw": "2026-12-25",
  "last_generation": {
@@ -523,8 +537,8 @@
   "problems": [],
   "head": "9690704762e7825b57f4ab0d05c7bb7986c8761d204bd0710f8e3c80070398e4"
  },
- "last_run": "2026-12-26T09:20:10+00:00",
- "last_success": "2026-12-26T09:20:10+00:00",
+ "last_run": "2026-12-26T09:22:21+00:00",
+ "last_success": "2026-12-26T09:22:21+00:00",
  "automation_status": "healthy",
  "open_errors": []
 }
