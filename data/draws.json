@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2026-12-30T00:19:31+00:00",
+ "updated_at": "2026-12-30T07:29:44+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -66879,7 +66879,8 @@
    "uk_millionaire_maker": "HPBK69620",
    "sources": [
     "national-lottery",
-    "euro-millions.com"
+    "euro-millions.com",
+    "win2day"
    ],
    "flags": [],
    "jackpot_gbp": {
@@ -68396,6 +68397,42 @@
   {
    "source": "euro-millions.com",
    "at": "2026-12-30T00:19:31+00:00",
+   "received": 104,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "national-lottery",
+   "at": "2026-12-30T07:29:43+00:00",
+   "received": 1,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2026-12-30T07:29:43+00:00",
+   "received": 2005,
+   "added": 0,
+   "confirmed": 1,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
+  },
+  {
+   "source": "euro-millions.com",
+   "at": "2026-12-30T07:29:44+00:00",
    "received": 104,
    "added": 0,
    "confirmed": 0,
