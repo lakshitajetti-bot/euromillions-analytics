@@ -579,14 +579,28 @@
    ],
    "errors": [],
    "ok": true
+  },
+  {
+   "at": "2026-12-31T08:40:26+00:00",
+   "at_uk": "2026-12-31T08:40:26+00:00",
+   "mode": "auto",
+   "event": "schedule",
+   "steps": [
+    "national-lottery: received 1, added 0, confirmed 0, conflicts 0",
+    "win2day: received 2005, added 0, confirmed 0, conflicts 0",
+    "euro-millions.com: FAILED (euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>)",
+    "evaluate: 4 draws evaluated"
+   ],
+   "errors": [],
+   "ok": true
   }
  ],
  "sources": {
   "national-lottery": {
-   "last_ok": "2026-12-30T12:50:41+00:00",
+   "last_ok": "2026-12-31T08:40:28+00:00",
    "last_result": {
     "source": "national-lottery",
-    "at": "2026-12-30T12:50:41+00:00",
+    "at": "2026-12-31T08:40:28+00:00",
     "received": 1,
     "added": 0,
     "confirmed": 0,
@@ -599,16 +613,16 @@
    "raw": {
     "file": "data/raw/national_lottery.xml",
     "sha256": "05178f9c753f6daa1c3b939773e287e1ffc70efec7c0ebdd407877f341ea827e",
-    "fetched_at": "2026-12-30T12:50:40+00:00",
+    "fetched_at": "2026-12-31T08:40:28+00:00",
     "bytes": 3835
    },
    "last_error": null
   },
   "win2day": {
-   "last_ok": "2026-12-30T12:50:41+00:00",
+   "last_ok": "2026-12-31T08:40:29+00:00",
    "last_result": {
     "source": "win2day",
-    "at": "2026-12-30T12:50:41+00:00",
+    "at": "2026-12-31T08:40:28+00:00",
     "received": 2005,
     "added": 0,
     "confirmed": 0,
@@ -621,7 +635,7 @@
    "raw": {
     "file": "data/raw/archive_results.csv",
     "sha256": "78f1b9a4d8c10acbb180ff992cd7b65b7f327347013792120546912ac56942e0",
-    "fetched_at": "2026-12-30T12:50:41+00:00",
+    "fetched_at": "2026-12-31T08:40:28+00:00",
     "bytes": 61176
    },
    "last_error": null
@@ -647,7 +661,7 @@
     "errors": [],
     "fetched_at": "2026-12-30T12:50:42+00:00"
    },
-   "last_error": null
+   "last_error": "2026-12-31T08:41:35+00:00 euro-millions.com: nothing parsed. https://www.euro-millions.com/results-history-2026: <urlopen error timed out>"
   }
  },
  "alerts": [],
@@ -667,8 +681,8 @@
   "confirmed_by_multiple_sources": 2000,
   "suspect": []
  },
- "last_data_import": "2026-12-30T12:50:42+00:00",
- "last_results_check": "2026-12-30T12:50:42+00:00",
+ "last_data_import": "2026-12-31T08:41:35+00:00",
+ "last_results_check": "2026-12-31T08:41:35+00:00",
  "last_analysis": "2026-12-29T22:44:37+00:00",
  "last_analysis_draw": "2026-12-29",
  "last_generation": {
@@ -685,8 +699,8 @@
   "problems": [],
   "head": "ee857e066dc8d4dcd4cb99946187ae5939b85395e1ac8bee393b1a994bce0088"
  },
- "last_run": "2026-12-30T12:50:40+00:00",
- "last_success": "2026-12-30T12:50:40+00:00",
+ "last_run": "2026-12-31T08:40:26+00:00",
+ "last_success": "2026-12-31T08:40:26+00:00",
  "automation_status": "healthy",
  "open_errors": []
 }
