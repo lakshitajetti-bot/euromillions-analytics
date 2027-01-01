@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2027-01-01T07:50:44+00:00",
+ "updated_at": "2027-01-01T22:46:56+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -66888,6 +66888,142 @@
     "currency": "GBP"
    },
    "detail_source": "euro-millions.com"
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "main": [
+    3,
+    33,
+    37,
+    39,
+    45
+   ],
+   "stars": [
+    1,
+    8
+   ],
+   "era": "2016",
+   "star_max": 12,
+   "draw_number": 2012,
+   "jackpot": null,
+   "jackpot_winners": 0,
+   "rollover": true,
+   "prizes": [
+    {
+     "tier": 1,
+     "match": "5+2",
+     "winners_all": 0,
+     "winners_uk": 0,
+     "uk_total_gbp": 0.0,
+     "uk_prize_each_gbp": null
+    },
+    {
+     "tier": 2,
+     "match": "5+1",
+     "winners_all": 2,
+     "winners_uk": 0,
+     "uk_total_gbp": 0.0,
+     "uk_prize_each_gbp": null
+    },
+    {
+     "tier": 3,
+     "match": "5+0",
+     "winners_all": 2,
+     "winners_uk": 1,
+     "uk_total_gbp": 52062.1,
+     "uk_prize_each_gbp": 52062.1
+    },
+    {
+     "tier": 4,
+     "match": "4+2",
+     "winners_all": 28,
+     "winners_uk": 9,
+     "uk_total_gbp": 10423.8,
+     "uk_prize_each_gbp": 1158.2
+    },
+    {
+     "tier": 5,
+     "match": "4+1",
+     "winners_all": 512,
+     "winners_uk": 179,
+     "uk_total_gbp": 20871.4,
+     "uk_prize_each_gbp": 116.6
+    },
+    {
+     "tier": 6,
+     "match": "3+2",
+     "winners_all": 1184,
+     "winners_uk": 404,
+     "uk_total_gbp": 21533.2,
+     "uk_prize_each_gbp": 53.3
+    },
+    {
+     "tier": 7,
+     "match": "4+0",
+     "winners_all": 1264,
+     "winners_uk": 443,
+     "uk_total_gbp": 15549.3,
+     "uk_prize_each_gbp": 35.1
+    },
+    {
+     "tier": 8,
+     "match": "2+2",
+     "winners_all": 18068,
+     "winners_uk": 5866,
+     "uk_total_gbp": 71565.2,
+     "uk_prize_each_gbp": 12.2
+    },
+    {
+     "tier": 9,
+     "match": "3+1",
+     "winners_all": 24749,
+     "winners_uk": 8004,
+     "uk_total_gbp": 80040.0,
+     "uk_prize_each_gbp": 10.0
+    },
+    {
+     "tier": 10,
+     "match": "3+0",
+     "winners_all": 60549,
+     "winners_uk": 20225,
+     "uk_total_gbp": 153710.0,
+     "uk_prize_each_gbp": 7.6
+    },
+    {
+     "tier": 11,
+     "match": "1+2",
+     "winners_all": 101435,
+     "winners_uk": 32470,
+     "uk_total_gbp": 178585.0,
+     "uk_prize_each_gbp": 5.5
+    },
+    {
+     "tier": 12,
+     "match": "2+1",
+     "winners_all": 376793,
+     "winners_uk": 121743,
+     "uk_total_gbp": 560017.8,
+     "uk_prize_each_gbp": 4.6
+    },
+    {
+     "tier": 13,
+     "match": "2+0",
+     "winners_all": 903097,
+     "winners_uk": 297298,
+     "uk_total_gbp": 921623.8,
+     "uk_prize_each_gbp": 3.1
+    }
+   ],
+   "uk_millionaire_maker": "MPQD91336",
+   "sources": [
+    "national-lottery"
+   ],
+   "flags": [],
+   "jackpot_gbp": {
+    "amount": 24182050.0,
+    "currency": "GBP"
+   }
   }
  ],
  "quarantine": [],
@@ -68633,6 +68769,30 @@
    "quarantined": 0,
    "corrected": 0,
    "ignored_by_corrections": 0
+  },
+  {
+   "source": "national-lottery",
+   "at": "2027-01-01T22:44:44+00:00",
+   "received": 1,
+   "added": 1,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2027-01-01T22:44:44+00:00",
+   "received": 2005,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
   }
  ],
  "complete_vs_official_sequence": true
