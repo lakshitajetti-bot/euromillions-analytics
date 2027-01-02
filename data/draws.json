@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "description": "EuroMillions draw history. Numbers sorted ascending. null = information not available.",
- "updated_at": "2027-01-02T00:20:33+00:00",
+ "updated_at": "2027-01-02T07:17:40+00:00",
  "draws": [
   {
    "date": "2004-02-13",
@@ -66906,7 +66906,10 @@
    "era": "2016",
    "star_max": 12,
    "draw_number": 2012,
-   "jackpot": null,
+   "jackpot": {
+    "amount": 28901698.0,
+    "currency": "EUR"
+   },
    "jackpot_winners": 0,
    "rollover": true,
    "prizes": [
@@ -67017,13 +67020,16 @@
    ],
    "uk_millionaire_maker": "MPQD91336",
    "sources": [
-    "national-lottery"
+    "national-lottery",
+    "win2day",
+    "euro-millions.com"
    ],
    "flags": [],
    "jackpot_gbp": {
     "amount": 24182050.0,
     "currency": "GBP"
-   }
+   },
+   "detail_source": "euro-millions.com"
   }
  ],
  "quarantine": [],
@@ -68817,6 +68823,42 @@
    "quarantined": 0,
    "corrected": 0,
    "ignored_by_corrections": 5
+  },
+  {
+   "source": "national-lottery",
+   "at": "2027-01-02T07:17:37+00:00",
+   "received": 1,
+   "added": 0,
+   "confirmed": 0,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
+  },
+  {
+   "source": "win2day",
+   "at": "2027-01-02T07:17:37+00:00",
+   "received": 2006,
+   "added": 0,
+   "confirmed": 1,
+   "enriched": 0,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 5
+  },
+  {
+   "source": "euro-millions.com",
+   "at": "2027-01-02T07:17:40+00:00",
+   "received": 105,
+   "added": 0,
+   "confirmed": 1,
+   "enriched": 1,
+   "conflicts": 0,
+   "quarantined": 0,
+   "corrected": 0,
+   "ignored_by_corrections": 0
   }
  ],
  "complete_vs_official_sequence": true
